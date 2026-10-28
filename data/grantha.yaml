@@ -11,9 +11,7 @@ prefaces:
       - type: prose
         id: pe01
         text: |-
-          While bowing before the ALMIGHTY with folded hands, eyes pouring out tearful tales of misconduct life thus far, ripe with arrogance out of ignorance of the speck of the supreme being
-          permanently stay-put in my heart, a thought of wailing for redemption has been kindled by the ever-Compassionate Divine, with an indicative violent shiver in the spine & thud in the
-          chest convulsions on a glorious day recently. HE simply ordained "Don't worry, I just gave you the awakening kick. You ($jIvAtma$) are always part of my universal soul.($paramAtma$)
+          While bowing before the ALMIGHTY with folded hands, eyes pouring out tearful tales of misconduct life thus far, ripe with arrogance out of ignorance of the speck of the supreme being permanently stay-put in my heart, a thought of wailing for redemption has been kindled by the ever-Compassionate Divine, with an indicative violent shiver in the spine & thud in the chest convulsions on a glorious day recently. HE simply ordained "Don't worry, I just gave you the awakening kick. You ($jIvAtma$) are always part of my universal soul. ($paramAtma$)
           Wash out your sins by the Jet-spray of my $nAmoccAraNa$ i.e. chanting oul my name of various forms in some of the easiest ways (with total faith & dedication). AND LEAVE THE REST TO ME. You would be bestowed with the boon of salvation i.e. $mokSam$: You merging back with me as always."
       - type: prose
         id: pe02
@@ -63,14 +61,16 @@ prefaces:
       - type: prose
         id: pe07
         text: |-
-          He atones-oh,earthly being! You simply carry out all assigned work & appropriate jobs throughout all stages of your life period with total devotion minus self-interest, as a right and rightful way of spending life lively but without claiming any right and demand for results and fruits as per your wishes and prescriptions because I AM the one that grants the appropriate entitlements. He ordained.
+          He atones - "Oh, earthly being! You simply carry out all assigned work & appropriate jobs throughout all stages of your life period with total devotion minus self-interest, as a right and rightful way of spending life lively but without claiming any right and demand for results and fruits as per your wishes and prescriptions because I AM the one that grants the appropriate entitlements" He ordained.
       - type: prose
         id: pe08
         text: |-
           Give up "$a$"- $ahaGkAram$ - Arrogance/prejudiced pride
+
           "$A$"- $Agraham$ - Anger
           then surely you will be granted with
           "$i$" - $ihaloka sukham$ - happiness during earthly life period & Divine blessing
+
           "$I$" - $IzvarAnugraham$- Blessing for perpetual joy in Heaven.
       - type: prose
         id: pe09
@@ -78,8 +78,8 @@ prefaces:
       - type: sloka
         id: pe10
         hk: |-
-          durbhikSecAnadAtAram, sumikSecahariNyadam.
-          caturoham namasyAmiraNe dhIramRte zucim..
+          durbhikSe cAnna dAtAram, subhikSe ca hiraNyadam.
+          caturoham namasyAmi, raNe dhIram mRte zucim..
       - type: prose
         id: pe11
         text: |-
@@ -100,8 +100,8 @@ prefaces:
       - type: sloka
         id: pe14
         hk: |-
-          yamovaivasvato devoyasya sohRdayasthitaH tasyana
-          vivAda stho mAgaGgAm mAkuruSvataH .
+          yamo vaivasvato devo yasya te hRdaye sthitaH.
+          tena cedavivAdaste mA gaGgAm mA kurUn gamaH..
       - type: prose
         id: pe15
         text: |-
@@ -109,9 +109,9 @@ prefaces:
       - type: sloka
         id: pe16
         hk: |-
-          sarvavedeSuyatpuNyam sarvatIrtheSu yatphalam.
-          tatphalam puruSaApnoti. stutvAdevam janArdanam.
-          zrI vAsudevanamostute..
+          sarvavedeSu yat puNyam sarvatIrtheSu yat phalam.
+          tat phalam puruSa Apnoti. stutvA devam janArdanam.
+          zrI vAsudeva namostute..
       - type: prose
         id: pe17
         text: |-
@@ -124,7 +124,11 @@ prefaces:
         text: $bhakti$ , i.e. devotion towards the divine has been best explained by the saint AADI SANKARACHARYA
       - type: sloka
         id: pe19
-        hk: aGkolam nijabIjasantati rayaskAnto palam sUcikA. sAndhvInaija - vibhuMlatAkSiti ruham sindhussaridvallabham prApnotIti yathA tathApazupate pAdAravinda dvayam. cetovRtti rupetyatiSTati sadAsAbhaktirityucyate..
+        hk: |-
+          aGkolam nijabIjasantatirayaskAntopalam sUcikA
+          sAdhvI naijavibhum latA kSitiruham sindhussaridvallabham.
+          prApnotIha yathA tathA pazupateH pAdAravindadvayam
+          cetovRttirupetya tiSThati sadA sA bhaktirityucyate..
       - type: prose
         id: pe20
         text: |-
@@ -2163,7 +2167,7 @@ items:
       u - zrI kRSNa mArgAnusaraNam
       U - zrI kRSNa AtmAnusandhAnam
       R - zrI kRSNAnugrahaprAptidvArA
-      zrI kRSNasAyujyasiddhi:
+      zrI kRSNasAyujyasiddhiH
     en: ''
     te: ''
   - type: verse
