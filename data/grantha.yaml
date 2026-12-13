@@ -1403,24 +1403,22 @@ items:
       (daza gAyatri samAkSarI)
     en: "All the Vedas, the meaning of the Vedas, the Vedanta literature that teaches dispassion, the God hidden in the Vedas and Vedantas is Sri Krishna! The sound, Om, the voice of the flute, the sound of Sri Krishna's conch called Panchajanya, the sound produced by reciting the Gita, meditation, sacrifices, the humorous conversations and witty remarks: all these are Sri Krishna's acts that cut off fear and suffering in worldly life at the root. The melody, love and voice in a song, the recitation of the Sama Veda, dance; the first dramatist of the world, who took the enchanting Jagan Mohini form; Shiva's dance, and the sound of the veena played by Sarasvati, are like nectar. All this is Sri Krishna; Sri Krishna is in all of this. Constant salutations to that God of gods, Sri Krishna, who pervades the whole world, the Lord of the universe, who gives me food, love, strength and devotion, and at the end of this life merges me in his feet."
     te: 'వేదములన్నీ, వేదములకర్థము, వైరాగ్యము బోధించే వేదాంతసాహిత్యము, వేదవేదాంతములలో, నిబిడీకృతమైన దైవము శ్రీ కృష్ణుడే! శబ్దం, ఓంకారం, వేణుస్వరము, పాంచజన్యమనే శ్రీ కృష్ణుని శంఖపుధ్వని, గీతోచ్ఛారణ వల్ల కల్గిన శబ్దము, ధ్యానం, యజ్ఞ యాగములు, జరిపే హాస్యపు సంభాషణలు, చతురోక్తులు, ఇవన్నీ కూడా సంసారములోని భయము, వ్యధలను మొదలంటే నరికేసే శ్రీకృష్ణ చర్యలే. పాటలోని రాగము, ప్రేమ, స్వరము, సామవేదం చదవటం, నాట్యము, జగత్తులోని మొదటి నాటక కర్త, మాయాజగన్మోహినీ రూపం ధరించిన వాడు, శివుని నృత్యము, సరస్వతి చేసే వీణానాదం, అమృతం వంటిది. ఇవన్నీ శ్రీకృష్ణుడే - వీటన్నీటా శ్రీకృష్ణుడే. అటువంటి లోకమంతా వ్యాపించిన దేవదేవుడు శ్రీ కృష్ణునికి, నాకు తిండి, ప్రేమ, బలం, భక్తి ప్రసాదించి, యీజన్మాంతలో తన పాదములలో విలీనము చేసుకునే జగన్నాధులగు శ్రీకృష్ణ దైవమునకు సదావందనము.'
-  - type: verse
-    id: v105
-    no: '105'
-    title: zrIkRSNa sAyujya sAdhanam
-    hk: ''
+  - type: section
+    id: s29
+    hk: zrIkRSNa sAyujya sAdhanam
     en: The spiritual practice leading to union with Sri Krishna.
     te: 'శ్రీకృష్ణునితో ఐక్యమయ్యే మార్గం'
   - type: verse
-    id: v105a
-    no: 105a
+    id: v105-1
+    no: 105 (1)
     title: zrIkRSNasASTAGgam praNAmam
     hk: |-
       sASTAGga praNAmyAmyaham karuNAkRSNam mama sarvapApa hArakam, sarvajanmakarmaphala grahItAram cA bhayadam sarvadam zrIkRSNasAyujyadam..
     en: Prostration to Sri Krishna, the compassionate one who removes all my sins; who, with boundless mercy, takes upon himself the fruits of all the actions done in all births so that I need not bear them any longer; who removes fear, arranges everything, and gives liberation at the end of this life.
     te: 'దయామయుడు నా పాపములన్నీ పోగొట్టి, సర్వజన్మలలో చేసిన అన్ని కర్మల ఫలితములు ఇటుపై నేను భరించవలసిన అవసరం లేకుండా, అపారమైన కరుణతో తానే స్వీకరించి, భయం పోగొట్టి, అన్నీ అమర్చి, యీజన్మాంతంలో ముక్తినిచ్చే శ్రీకృష్ణునికి సాష్టాంగ నమస్కారము.'
   - type: verse
-    id: v105b
-    no: 105b
+    id: v105-2
+    no: 105 (2)
     title: zrI zrIkRSNa AtmArpaNam
     hk: |-
       sarvadevezam sarvavizvezam sarvesarvadAzritassarvadam suzlokezam .
