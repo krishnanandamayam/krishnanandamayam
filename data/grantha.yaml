@@ -2009,10 +2009,6 @@ items:
       zrInRsimha kizoram, brahmANDa kizoram, sadAvande, mokSadam me zrI kRSNam vizva kizoram ..
     en: "Salutations always to you, Mukunda who reclines on a banyan leaf, Lord Sri Krishna, who gives liberation, Muralimohana: to the gopa boy, the son of Vasudeva, the beloved child of Yashoda Devi, the enchanting boy, the son of Nanda, the young lion cub, the cowherd, the tender little one, who delights with games and songs, the small embodiment of love, who sings and dances, who roams Brindavan, the little darling who gave the bliss of Brahman through the Rasa Lila, and who alone, the fondly loved child, remained in all the worlds at the end of dissolution."
     te: 'గోపబాలుడు, వసుదేవ సుతుడు, యశోదాదేవి ముద్దుబిడ్డ, నందుని కుమారుడైన ముగ్ధబాలునికి, చిన్న సింహంపిల్ల, ఆవుల కాపరి, కోమలమైన చిన్నారి, ఆటపాటలతో మురిపించే, ప్రేమైక చిరుమూర్తి, పాటలు పాడే, నృత్యము నాడే, బృందావనవిహారి, రాసలీలద్వారా బ్రహ్మానందం పంచిన బుజ్జిబాబు, అన్నిలోకాలలో, ప్రళయాంతంలో, నిల్చిన ఏకైక ముద్దులమురిపాల బాల ముకుంద వటపత్రశాయీ! శ్రీకృష్ణ ప్రభో, మోక్షమిచ్చే మురళీ మోహనా, వందనం నీకెల్లపుడూ!'
-  - type: section
-    id: s26
-    hk: zrI kRSNAnugrahavaram
-    en: ''
   - type: verse
     id: v151
     no: '151'
@@ -2055,6 +2051,10 @@ items:
       However, a word of caution: those who worship one divine form while despising another, driven by ego, will fall into lower spiritual states. The text offers a profound nine-syllable mantra (Navakshari): OM SRI SHIVARAMAKRISHNAYA NAMAH.
       The ultimate guidance is to worship with devotion, seeking liberation.
     te: 'ఈ గీతిక తెలుగు లోనే ఉన్నది'
+  - type: section
+    id: s26
+    hk: zrI kRSNAnugrahavaram
+    en: ''
   - type: verse
     id: v153
     no: '153'
