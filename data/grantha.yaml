@@ -1942,8 +1942,8 @@ items:
     en: Salutations to Sri Krishna, who gives me liberation. O Sri Krishna! Free me, free me! Sri Krishna, remover of sins! Grant liberation!
     te: 'నాకు మోక్షమిచ్చే శ్రీకృష్ణునికి నమస్కారం. ఓ శ్రీకృష్ణా! ముక్తిని నాకు ముక్తిగా వెయ్యి. పాపహారి శ్రీకృష్ణా! కైవల్యమిమ్మా!'
   - type: verse
-    id: v147
-    no: '147'
+    id: v147-1
+    no: 147 (1)
     title: zrI kRSNa mAnasika darzanam
     hk: |-
       zrI kRSNam manasAdarzayAmi.
@@ -1957,6 +1957,18 @@ items:
       mokSam dehI.
     en: I am able to see Sri Krishna with the mind. By his grace this experience is unprecedented, wonderful, a great delight, and gives endless joy that cannot be put into words. In the joy of seeing him, I praise Lord Sri Krishna in this way. You whose form is the union of Brahma, Vishnu and Shiva! God of gods whom sattva, rajas and tamas cannot approach! Incomparable hero in the three worlds! Salutations! Victory! You who took ten incarnations! Rama who slew the ten-headed Ravana! You who grant everything asked to the people of all worlds! Salutations! Victory! You who rule all the worlds! Giver of all boons! Cosmic form who is hidden within all worlds! Son of Vasudeva! Radhanatha! Husband of Rukmini! Sri Krishna! Salutations! Victory! You who always show kindness to those who take refuge in you, who look on all alike, who delight Yashoda, the complete incarnation, the best of the best of men! My beloved God, who granted me your divine vision and who will merge me into yourself forever! God of gods, joy incarnate! Salutations! Victory, victory! Om Sri Krishna! Grant me liberation!
     te: 'శ్రీకృష్ణుని మనస్సుతో చూడ గలుగుతున్నాను - వారి అనుగ్రహ వల్ల యీ అనుభవం అపూర్వం, అద్భుతం, మహాసంతోషకారి, మాటలలో చెప్పలేని అంతము ఎరుగని ఆనందం కల్గిస్తుంది. వారిని చూసిన ఆనందంతో, శ్రీకృష్ణ భగవానుని, యీవిధంగా స్తోత్రం చేస్తున్నాను. బ్రహ్మ విష్ణుశివుల సమైక్యమైన ఆకారము గలవాడా! సత్వరజస్తమో గుణములు దరిచేరరాని దేవాది దేవా! ముల్లోకాలలోనూ సాటిలేని శూరుడా! నమస్కారం! జయమగుగాక! పదిఅవతరాలెత్తిన వాడా! పది తలల రావణుని పరిమార్చినరామా! అన్నిలోకాలలోని వారికీ కోరినవన్నీ ఒసగేవాడా! నమస్కారం జయమగుగాక! అన్నిలోకాలకు పరిపాలకు డా! అన్ని వరాలిచ్చేవాడా! అన్నిలోకాలలో నిబిడీకృతమైన, విశ్వరూపుడా! వసుదేవుని పుత్రుడా! రాధానాధా! రుక్మిణి పతీ! శ్రీకృష్ణా! నమస్కారం జయమగుగాక! ఎపుడూ నిన్నాశ్రయించిన వారి మీద దయచూపే, నమంగా చూసే, యశోదకు సంతోషకారి, పరిపూర్ణమైన పురుషోత్తమోత్తమ అవతారా! నాకు నీదివ్య దర్శనం ప్రసాదించిన, శాశ్వతంగా నీలోకలుపుకునే, నా ఆరాధ్యదైవమా! ఆనందము మూర్తీభవించిన దేవదేవా! నమస్కారం జయం జయం, ఓం శ్రీకృష్ణా! నాకు ముక్తినిమ్ముసుమా!'
+  - type: verse
+    id: v147-2
+    no: 147 (2)
+    hk: ''
+    en: ''
+    te: ''
+  - type: verse
+    id: v147-3
+    no: 147 (3)
+    hk: ''
+    en: ''
+    te: ''
   - type: verse
     id: v148
     no: '148'
