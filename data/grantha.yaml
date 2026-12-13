@@ -1470,6 +1470,7 @@ items:
   - type: verse
     id: v109-1
     no: 109 (1)
+    title: dhyAnAntara namovAkam (1)
     hk: |-
       oM vande vinAyakam kumAram vAyunandanam ca parandhAmam zrI raghu rAmam .
       brahmaviSNuzziva zrIdevI svarupa vaMzImohanam zrI rAdhA kRSNam mokSadam .
@@ -1478,6 +1479,7 @@ items:
   - type: verse
     id: v109-2
     no: 109 (2)
+    title: dhyAnAntara namovAkam (2)
     hk: |-
       oM namo digdazA pradIpta praNava divyadhavaLa (prabhaJjana) prakAzam sundarezvaram .
       (zivam zivAnIzam somazekharam sarvezvaram sarvadam sarva rogaghnam ca ripughnam zAzvata sAyujyadam) zivam zivAnIzam zrIkRSNAnandamayam zambhum mama zrIkRSNa sAyujyadam ..
@@ -1486,27 +1488,19 @@ items:
   - type: verse
     id: v110
     no: '110'
-    title: phaNiphaNAgra zrIkRSNapadavinyAsam
     hk: |-
-      duSTa zikSaNa vilakSaNa vilAsam .
-      bAlakRSNa kathAzravaNam ca nAmagAnam dhRvam jIvanmuktidAyakam .
-
-      sarvAparAdhAn kSamadhvam
-      bhagavatprasAdam
-      sarvam zrIrAdhAkRSNArpaNamastu
-      zrIkRSNa zaraNAgataH lekhakaH
+      phaNiphaNAgra zrIkRSNapadavinyAsam, duSTa zikSaNa vilakSaNa vilAsam .
+      bAlakRSNa kathAzravaNam ca nAmagAnam dhRvam jIvanmuktidAyakam ..
     en: The effortless dance of Sri Krishna's feet on the hood of the serpent (on Kaliya's head), a novel way of punishing the wicked! Liberation comes by listening to the stories full of the plays of dear Gopala Krishna, or by meditating on him by each of his names.
     te: 'పాముపడగ (కాళీయుని తలపై) నిలిపిన శ్రీకృష్ణుని పదముల అలవోక నృత్యము, దుష్టులను శిక్షించే వినూత్న పద్ధతి! ముద్దు గోపాల కృష్ణుని లీలలలో నిండిన కథలు విన్నా, పేరు పేరుగా ధ్యానంచేసినా ముక్తి కల్గుతుంది.'
   - type: section
     id: s22
     hk: |-
-      punaH zrIkRSNapadadhyAnam
-      navanamakam
+      punaH zrIkRSNapadadhyAnam (navanamakam)
     en: ''
   - type: verse
     id: v111
     no: '111'
-    title: punaH zrIkRSNadhyAnam (navanamakam)
     hk: |-
       oM kAra svarUpam, oM kArAlaGkRtam, oM kAra jaTAjUTa dharam oM kAra nAdapriyam, oM kArIzvaram .
       oM kAratejam, oM kAra nAdAmRtAnandapradam, oM kArakSetrezvaram, oM trinetram .
@@ -1537,7 +1531,7 @@ items:
     no: '114'
     hk: |-
       tam nakhazikha paryantamadbhata saundarya zobhitAGgam .
-      zikhipiJchamauLim, mRdUmadhurahAsapradIptavadanam .
+      zikhipiJchamauLim, mRdumathurahAsapradIptavadanam .
       khaluharam khANDavadahana kArakam, baliSTham, balarAmAnujam .
       akhaNDatejorAzim Adidaivam, zrIkRSNam, vande, me, mokSadam ..
     en: 'Salutations to Sri Krishna, who gives me liberation: shining with immense beauty in his limbs from head to toenail, with the peacock feather in his hair, his face lovely with a fine smile, the slayer of the wicked, the cause of the burning of the Khandava forest, of immense strength, the younger brother of Balarama, an endless mass of light, the first of the gods.'
@@ -1547,15 +1541,15 @@ items:
     no: '115'
     hk: |-
       bAlakRSNam gopAlakRSNam rAdhAkRSNam rAsakrIDAkRSNam .
-      dhyAyetsadAyoga kRSNam, lIlA kRSNam mokSadam, me, vaMzImohana kRSNam .
+      dhyAyetsadAyoga kRSNam, lIlA kRSNam mokSadam me, vaMzImohana kRSNam ..
     en: 'Salutations to Sri Krishna, the giver of liberation: to Bala Krishna, the cowherd, who danced the dance of love with Radha, who gave the Gita and the science of yoga, the joy of games and songs, who enchants listeners with the music of the flute.'
     te: 'బాలకృష్ణునికి, ఆవులకాపరికి, రాధతో కలిసి ప్రేమ నాట్యము సల్పిన వానికి, గీతా యోగవిద్యలనిచ్చిన ఆటపాటల ఆనందుడు, మురళీగానంతో శ్రోతలను మంత్రముగ్ధులను చేసే మోక్షప్రదాత శ్రీకృష్ణునికి వందనం.'
   - type: verse
     id: v116
     no: '116'
     hk: |-
-      zrIkRSNadevaram halarAmAnujam, govardhanoddhArakam navanIta
-      coram nanda nandanam gopIvastraharam duSTavanitAraJca phaNirAja bANAsuramardana madana gopAlam vana vihAralIlAvinodinam .
+      zrIkRSNadevaram balarAmAnujam, govardhanoddhArakam navanIta
+      coram nanda nandanam gopIvastraharam duSTavanitArim ca phaNirAja bANAsuramardana madana gopAlam vana vihAralIlAvinodinam .
       ziSTastrImAnarakSakam bhArataraNasArathim vizvarUpam vizvajanAkarSaka vigraham .
       namAmi bhagavadgItA govindam muktimArgabodhakam mukundam vande, me, zrIkRSNam mokSadam ..
     en: "Salutations to Sri Krishna, who gives me liberation: the younger brother of Balarama, who lifted Mount Govardhana and protected the cows and cowherds, the butter thief, the son of Nanda, the cunning thief who carried off the gopikas' clothes (and who later saved Draupadi from dishonour by giving endless saris), who trampled down those who strayed from dharma such as Kaliya and Banasura, who roamed and delighted in Brindavan with games and songs, the chief deity behind the Bharata war, who took the cosmic form, the divinely beautiful one who can attract all worlds, who showed the path of liberation through the Bhagavad Gita."
@@ -1564,8 +1558,7 @@ items:
     id: v117
     no: '117'
     hk: |-
-      viSNum vizvavibhum virATa svarUpam vimalApatim virAjam
-      vikramam .
+      viSNum vizvavibhum virATa svarUpam vimalApatim virAjam vikramam .
       vizvAdhAram vijitAtmAnam vaSaTkAram vanamAlim, namo, zrIkRSNam, muktidam ..
     en: 'Salutations to Sri Krishna, who gives liberation: Vishnu, the lord of all worlds, the cosmic form, the husband of Lakshmi, resplendent with strength and valour, the very support of the universe, the great wrestler of the world, the ruler of the forests.'
     te: 'విష్ణుమూర్తి, అన్నిలోకాలకు ప్రభువు, విరాట్ స్వరూపుడు, లక్ష్మీపతి, బలపరాక్రమాలతో శోభిల్లేవాడు, విశ్వానికే ఆధారభూతుడు, జగజ్జట్టి, వనములకు పాలకుడు, ముక్తినిచ్చే శ్రీకృష్ణునికి నమస్కారము.'
@@ -1574,8 +1567,8 @@ items:
     no: '118'
     title: nirmalatvam (zrIkRSNapadapIThikA)
     hk: |-
-      vaTapatrazAyim vizvAtmAnam aGguSThakrIDAdbhuta lIlAbAlam zrIkRSNam harim zAzvatagm zivamacyutam.
-      tam nArAyaNam zrImannArAyaNam ArtatrAyaparAyaNam AdinArAyaNam vande, zrIkRSNam sarvArthadam, me, zrIkRSNa caraNa vilInavaradam ..
+      vaTapatrazAyim vizvAtmAnam aGguSThakrIDAdbhuta lIlAbAlam zrIkRSNam harim {zAzvatagM} zivamacyutam.
+      tam nArAyaNam zrImannArAyaNam ArtatrANaparAyaNam AdinArAyaNam vande, zrIkRSNam sarvArthadam, me, zrIkRSNa caraNa vilInavaradam ..
     en: "Respectful salutations to Sri Krishna, who gives everything and, at the end of this life, liberation: the little boy who at the time of dissolution floats on the water and delights in sucking the toe of his right foot on a banyan leaf as a child's act, the eternal one who is himself Shiva and Achyuta, who cherishes those who bow to him asking for protection."
     te: 'ప్రళయకాలంలో నీటిపైన త్రేలియాడుతూ, మఱ్ఱి ఆకుమీద తన కుడికాలి బొటనవ్రేలును శిశుచేష్టగా చీకుతూ వినోదించే చిన్ని బాలుడు, శాశ్వతుడు, శివుడు, అచ్యుతుడు తానైనవాడు, కావుమని మ్రొక్కేవారిని ఆదరించేవాడు, అన్నీ ఇచ్చి, యీ జన్మాంతంలో కైవల్యమిచ్చే శ్రీకృష్ణునికి నమస్సుమాంజలి.'
   - type: verse
@@ -1584,14 +1577,15 @@ items:
     hk: |-
       kaLyANakRSNam kamanIyarupam kAma janakam kAmitArthadam
       karuNA kRSNam kRSNasundaram .
-      kRSNamAnarakSakam kRSNasArathim ca kRSNagItAcAryam tam zrIkRSNam vande me zrIkRSNakaivalyadam ..
+      kRSNam kRSNamAnarakSakam kRSNasArathim ca kRSNagItAcAryam tam zrIkRSNam vande me zrIkRSNakaivalyadam ..
     en: "Salutations to Sri Krishna, who gives me liberation: the auspicious, eye-pleasing beauty (the father of Manmatha), who creates desires and fulfils them, the compassionate one, shining with the colour of a blue cloud, the protector of Draupadi's honour, the charioteer of Arjuna, the giver of the Bhagavad Gita. (The name \"Krishna\" belongs also to Draupadi and Arjuna.)"
     te: 'శుభములనిచ్చే కంటికింపైన రూపసి, (మన్మధుని తండ్రి) కోరికలు పుట్టించి వాటిని తీర్చేవాడు, కరుణామయుడు, నీలిమేఘవర్ణంతో మెరిసేవాడు, ద్రౌపదీ మానరక్షకుడు, అర్జునసారథి, భగవద్గీతా ప్రదాత నాకు మోక్షకారకుడు శ్రీకృష్ణునికి వందనం. (“కృష్ణ” అన్నపేరు ద్రౌపదికీ, అర్జునునికీ కూడ వున్నది.)'
   - type: section
     id: s23
     hk: |-
-      zrI kRSNa priyopaniSat
-      navakusumA
+      zrI kRSNa priyopaniSat (navakusumAH)
+
+      oM lakSmIgaNeza sahita zrI kRSNAya namaH
     en: ''
   - type: verse
     id: v120-0
