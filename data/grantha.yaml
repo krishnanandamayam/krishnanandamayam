@@ -1460,11 +1460,9 @@ items:
       (108 akSaramula kUrpu)
     en: 'May there always be auspiciousness for Sri Narasimha Swami, Ganesha, Shanmukha, Anjaneya, Sri Rama, Dattatreya, Adi Narayana the Parabrahman, Vishnu, Shiva, Lakshmi and Gauri who give all auspiciousness, Sai Baba, Samba Sadashiva who cherishes those who take refuge, Jagannatha, the God of all gods, Gopalakrishna who delights in play, and Sri Krishna Swami who gives liberation! May all the worlds be well!'
     te: 'శ్రీనృసింహస్వామికి, గణేశునికి, షణ్ముఖునికి, ఆంజనేయునికి, శ్రీరామునికి, దత్తాత్రేయునికి, పరబ్రహ్మ అయిన ఆదినారయణునికి, విష్ణు, శివ, అన్ని మంగళాలనిచ్చే లక్ష్మీ, గౌరీ, దేవీలకు, సాయి బాబాకు, ఆశ్రయించిన వారిని ఆదరించే సాంబసదాశివునికి, జగన్నాధుడు, దేవులందరకు దేవుడు, లీలావినోదాల గోపాలకృష్ణునికి, మోక్షమిచ్చే శ్రీకృష్ణ స్వామికి ఎల్లపుడూ మంగళమగు గాక! అన్నిలోకాలకు శుభమగుగాక!'
-  - type: verse
-    id: v109
-    no: '109'
-    title: dhyAnAntara namovAkam
-    hk: ''
+  - type: section
+    id: s30
+    hk: vizva jaya maGgaLam
     en: |-
       Concluding prayer upon meditation
     te: |-
@@ -1479,7 +1477,7 @@ items:
     te: 'గణేశునికి, సుబ్రహ్మణ్యనికి, హనుమకు, పరంధాముడైన శ్రీరామునికి, బ్రహ్మ, విష్ణు, శివ, రాజరాజేశ్వరి, గాయత్రి అందరి స్త్రీపురుష స్వరూపులైన దేవులందరిని, తన విశ్వరూపంలో ఇముడ్చుకున్న వంశీ మోహన కృష్ణుడు, కైవల్య ప్రదుడైన శ్రీకృష్ణునికి వందనం.'
   - type: verse
     id: v109-2
-    no: 109(2)
+    no: 109 (2)
     hk: |-
       oM namo digdazA pradIpta praNava divyadhavaLa (prabhaJjana) prakAzam sundarezvaram .
       (zivam zivAnIzam somazekharam sarvezvaram sarvadam sarva rogaghnam ca ripughnam zAzvata sAyujyadam) zivam zivAnIzam zrIkRSNAnandamayam zambhum mama zrIkRSNa sAyujyadam ..
