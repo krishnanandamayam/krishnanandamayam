@@ -1947,49 +1947,51 @@ items:
     title: zrI kRSNa mAnasika darzanam
     hk: |-
       zrI kRSNam manasAdarzayAmi.
-      zrI kRSNamanodarzanam divyAnandakaram, anantam, anirvacanIyam, adbhutam.
-
-      zrI kRSNadarzanAnandastotram
-      trimUrtyaika rupAya, triguNAtIta devAya, trivikramAya devadevezvarAya - namonamaH maGgaLam .
-      dazAvatAra dharAya, dazakaNTha harAya, dAzarathAya, vizvavaradAya, zrI rAmacandrAya - namonamaH maGgaLam.
-      vizvezAya, vizvavaradAya, vizvavyAptAya, vizvarUpAya vAsudevAya, zrI rAdhezAya, rukmiNI prANezAya namo namaH maGgaLam .
-      sadAzritavatsalAya sadAzivAya, yazodAnandakRSTAya sampUrNAvatArAya, mamazrI zrIkRSNA divyadarzanapradAya, zrI zrI kRSNasAyujyadAya mama, zrI zrI kRSNa AnandamUrtaye namo namo namaH maGgaLam - hare zrI kRSNa .
-      mokSam dehI.
+      zrI kRSNamanodarzanam divyAnandakaram, anantam, anirvacanIyam, adbhutam..
     en: I am able to see Sri Krishna with the mind. By his grace this experience is unprecedented, wonderful, a great delight, and gives endless joy that cannot be put into words. In the joy of seeing him, I praise Lord Sri Krishna in this way. You whose form is the union of Brahma, Vishnu and Shiva! God of gods whom sattva, rajas and tamas cannot approach! Incomparable hero in the three worlds! Salutations! Victory! You who took ten incarnations! Rama who slew the ten-headed Ravana! You who grant everything asked to the people of all worlds! Salutations! Victory! You who rule all the worlds! Giver of all boons! Cosmic form who is hidden within all worlds! Son of Vasudeva! Radhanatha! Husband of Rukmini! Sri Krishna! Salutations! Victory! You who always show kindness to those who take refuge in you, who look on all alike, who delight Yashoda, the complete incarnation, the best of the best of men! My beloved God, who granted me your divine vision and who will merge me into yourself forever! God of gods, joy incarnate! Salutations! Victory, victory! Om Sri Krishna! Grant me liberation!
     te: 'శ్రీకృష్ణుని మనస్సుతో చూడ గలుగుతున్నాను - వారి అనుగ్రహ వల్ల యీ అనుభవం అపూర్వం, అద్భుతం, మహాసంతోషకారి, మాటలలో చెప్పలేని అంతము ఎరుగని ఆనందం కల్గిస్తుంది. వారిని చూసిన ఆనందంతో, శ్రీకృష్ణ భగవానుని, యీవిధంగా స్తోత్రం చేస్తున్నాను. బ్రహ్మ విష్ణుశివుల సమైక్యమైన ఆకారము గలవాడా! సత్వరజస్తమో గుణములు దరిచేరరాని దేవాది దేవా! ముల్లోకాలలోనూ సాటిలేని శూరుడా! నమస్కారం! జయమగుగాక! పదిఅవతరాలెత్తిన వాడా! పది తలల రావణుని పరిమార్చినరామా! అన్నిలోకాలలోని వారికీ కోరినవన్నీ ఒసగేవాడా! నమస్కారం జయమగుగాక! అన్నిలోకాలకు పరిపాలకు డా! అన్ని వరాలిచ్చేవాడా! అన్నిలోకాలలో నిబిడీకృతమైన, విశ్వరూపుడా! వసుదేవుని పుత్రుడా! రాధానాధా! రుక్మిణి పతీ! శ్రీకృష్ణా! నమస్కారం జయమగుగాక! ఎపుడూ నిన్నాశ్రయించిన వారి మీద దయచూపే, నమంగా చూసే, యశోదకు సంతోషకారి, పరిపూర్ణమైన పురుషోత్తమోత్తమ అవతారా! నాకు నీదివ్య దర్శనం ప్రసాదించిన, శాశ్వతంగా నీలోకలుపుకునే, నా ఆరాధ్యదైవమా! ఆనందము మూర్తీభవించిన దేవదేవా! నమస్కారం జయం జయం, ఓం శ్రీకృష్ణా! నాకు ముక్తినిమ్ముసుమా!'
   - type: verse
     id: v147-2
     no: 147 (2)
-    hk: ''
+    title: zrI kRSNadarzanAnandastotram
+    hk: |-
+      trimUrtyaika rupAya, triguNAtIta devAya, trivikramAya devadevezvarAya - namonamaH maGgaLam .
+      dazAvatAra dharAya, dazakaNTha harAya, dAzarathAya, vizvavaradAya, zrI rAmacandrAya - namonamaH maGgaLam .
+      vizvezAya, vizvavaradAya, vizvavyAptAya, vizvarUpAya vAsudevAya, zrI rAdhezAya, rukmiNI prANezAya namo namaH maGgaLam .
+      sadAzritavatsalAya sadAzivAya, yazodAnandakRSNAya sampUrNAvatArAya, mamazrI zrIkRSNA divyadarzanapradAya, zrI zrI kRSNasAyujyadAya mama, zrI zrI kRSNa AnandamUrtaye namo namo namaH..
     en: ''
     te: ''
   - type: verse
     id: v147-3
     no: 147 (3)
-    hk: ''
+    title: maGgaLam
+    hk: |-
+      hare zrI kRSNa .
+      mokSam dehI..
     en: ''
     te: ''
   - type: verse
     id: v148
     no: '148'
-    title: jayamaGgaLa bharatAvAkyam
+    title: jayamaGgaLa bharatavAkyam
     hk: 'maGgaLam jaya maGgaLam sarvamaGgaLam vizvajayamaGgaLam ..'
     en: Victory, victory, completely! May there be victory at all times, for everyone, everywhere, for the dwellers of all worlds!
     te: 'జయం జయం పూర్తిగా! అన్నిటా అందరికీ అన్నివేళలా అన్ని లోకాల వాసులకూ జయమగుగాక!'
   - type: verse
     id: v149
     no: '149'
+    title: zrI kRSNa dhyAna phalitam
     hk: |-
       etatsarvam zrI kRSNAjJAnusAram zrI kRSNAnugraha prasAdam .
       zrI kRSNa lIlAgItA ssarvam, zrI kRSNa varapradAnam .
-      zrI kRSNAnandamayam ca, zrI kRSNahAnaprakAzam .
-      zrI rAthAkRSNadhyAna phalitam, zAzvata zrI kRSNa sAyujyam..
+      zrI kRSNAnandamayam ca, zrI kRSNahAsaprakAzam .
+      zrI rAdhAkRSNadhyAna phalitam, zAzvata zrI kRSNa sAyujyam..
     en: "These deeds, writings, songs, meditations, hymns, games and songs, all the songs of Sri Krishna's plays, are all graciously given by Sri Krishna! Talking about Sri Krishna's plays and singing in fondly chosen melodies are all boons he gave. Offering prayers to Lord Sri Radha-Krishna, his divine, joyful, smile-lit splendour, is nothing but merging as a part into his sacred feet, so that there is no further birth. What more do I need than this, Kannayya! Keep on showing me mercy!"
     te: 'యీచేతలు, వ్రాతలు, గీతాలా పనలు, ధ్యానములు, భజనలు, ఆటపాటలు, శ్రీకృష్ణ లీలాగానములన్నీ శ్రీకృష్ణులు అనుగ్రహించి దయ చేసినవే! శ్రీకృష్ణుల లీలలు ముచ్చటించుకోవటం, మురిపెంగారాగాలు తియ్యటం, అన్నీ వారిచ్చినవరమే. వారి దివ్యానందమయమైన, చిరునవ్వుల వెలుగు జిలుగుల చిందులు, శ్రీరాధాకృష్ణ ప్రభువులను ప్రార్థించటం ఇక మరుజన్మ లేని విధంగా వారి పవిత్రపాదములలో అంశగా కలిసిపోవటమే! ఇంతకన్నా ఏదైనా నాకెందుకు కన్నయ్యా! నన్ను కరుణిస్తూ ఉంటూనే వుండు సుమీ.'
   - type: verse
     id: u3
     no: ''
-    hk: bhagavatprasAdam - sarvam zrI rAdhAkRSNArpaNamastu sarvAparAdhAna kSamadhvam mokSasAdhanamastu
+    hk: bhagavatprasAdam - sarvam zrI rAdhAkRSNArpaNamastu sarvAparAdhAn kSamadhvam mokSasAdhanamastu
     en: By the grace of the Lord - may everything be an offering to Sri Radha-Krishna. May all offenses be forgiven, and may this become the means to liberation
     te: |-
       భగవత్ప్రసాదం: ఇది భగవంతుని దివ్య అనుగ్రహము/పవిత్రమైన ప్రసాదము.
@@ -2001,10 +2003,10 @@ items:
     no: '150'
     title: zrI kRSNa kizoravilAsam
     hk: |-
-      oM.. nandakizoram gopakizoram, vasukizoram, lazokizoram.
+      oM.. nandakizoram gopakizoram, vasukizoram, yazokizoram.
       bAlakizoram, gopAlakizoram, lIlAkizoram, rAgakizoram.
       nAdakizoram, nATyakizoram, bRndAkizoram brahmAnandakizoram.
-      zrInRsimha kizoram, brahmANda kizoram, sadAvande, mokSadam me zrI kRSNam vizva kizoram ..
+      zrInRsimha kizoram, brahmANDa kizoram, sadAvande, mokSadam me zrI kRSNam vizva kizoram ..
     en: "Salutations always to you, Mukunda who reclines on a banyan leaf, Lord Sri Krishna, who gives liberation, Muralimohana: to the gopa boy, the son of Vasudeva, the beloved child of Yashoda Devi, the enchanting boy, the son of Nanda, the young lion cub, the cowherd, the tender little one, who delights with games and songs, the small embodiment of love, who sings and dances, who roams Brindavan, the little darling who gave the bliss of Brahman through the Rasa Lila, and who alone, the fondly loved child, remained in all the worlds at the end of dissolution."
     te: 'గోపబాలుడు, వసుదేవ సుతుడు, యశోదాదేవి ముద్దుబిడ్డ, నందుని కుమారుడైన ముగ్ధబాలునికి, చిన్న సింహంపిల్ల, ఆవుల కాపరి, కోమలమైన చిన్నారి, ఆటపాటలతో మురిపించే, ప్రేమైక చిరుమూర్తి, పాటలు పాడే, నృత్యము నాడే, బృందావనవిహారి, రాసలీలద్వారా బ్రహ్మానందం పంచిన బుజ్జిబాబు, అన్నిలోకాలలో, ప్రళయాంతంలో, నిల్చిన ఏకైక ముద్దులమురిపాల బాల ముకుంద వటపత్రశాయీ! శ్రీకృష్ణ ప్రభో, మోక్షమిచ్చే మురళీ మోహనా, వందనం నీకెల్లపుడూ!'
   - type: section
