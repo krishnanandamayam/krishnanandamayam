@@ -1738,8 +1738,7 @@ items:
     no: ''
     title: manavi
     hk: |-
-      cinmayAnanda zrIkRSNulu anugrahiJci tAnupaliki, yI
-      ceta vrAyiJci nannu tarimpacesitiri.
+      cinmayAnanda zrIkRSNulu {anugrahiMci} tAnupaliki, yI ceta {vrAyiMci} nannu {tariMpacesitiri} .
     en: 'My prayer: May Sri Krishna, the embodiment of conscious bliss, bless me and, through His grace, write with this hand and carry me across (liberate me)'
     te: 'ఈ గీతిక తెలుగు లోనే ఉన్నది'
   - type: section
@@ -1752,7 +1751,7 @@ items:
     hk: |-
       oM zrI mahAgaNAdhipataye namaH
       oM zrI rAma zrI kRSNa parabrahmaNe namaH
-      zrI zrI zrI kRSNa - dAsa samvAdam
+      zrI zrI zrI kRSNa - dAsa saMvAdam
     en: |-
       Om, salutations to Sri Maha Ganadhipati (the great Lord of the Ganas, Ganesha)
       Om, salutations to Sri Rama, Sri Krishna, the Supreme Brahman
