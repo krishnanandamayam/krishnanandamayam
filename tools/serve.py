@@ -163,6 +163,7 @@ def _row(e, group, head, marked):
         "type": e["type"],
         "no": e.get("no", ""),
         "merged": store.merged_of(e),  # the verses folded into this one: their numbers still find it
+        "was": store.was_of(e),
         "label": label_of(e),
         "group": group,
         "issues": len(issues),
@@ -180,6 +181,7 @@ def api_entry(entry_id: str):
         "type": e["type"],
         "no": e.get("no", ""),
         "merged": store.merged_of(e),
+        "was": store.was_of(e),
         "nextIsVerse": _next_is_verse(doc, entry_id),
         "fields": fields_of(e),
         "committed": head,
@@ -300,7 +302,8 @@ def api_merge(body):
     """Fold the verse after this one into it as its Telugu version (see store.merge_dual)."""
     with LOCK:
         doc = store.load()
-        done = store.merge_dual(doc, str(body.get("id", "")))
+        absorb = [str(i) for i in body["absorb"]] if body.get("absorb") else None
+        done = store.merge_dual(doc, str(body.get("id", "")), absorb, body.get("number"))
         store.save(doc)
         build.build(quiet=True)
     return {"merged": done, "git": git_summary()}

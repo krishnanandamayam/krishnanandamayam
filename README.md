@@ -50,6 +50,7 @@ on the verse in the editor (under the rendition box); the file records it in opt
 | `hk_te:` | the Telugu version of a dual verse (HK, stored in zuddha like every `hk`); `hk` stays the Sanskrit |
 | `dual: true` | show `hk_te` beside `hk`, side by side in **Telugu script only**; every other script shows only `hk`. With a dual verse whose `hk` is empty (Sanskrit not entered yet) other scripts show nothing. Turn it off and `hk_te` stays in the file |
 | `merged:` | the verses folded into this one (`id` and `no`); their old numbers and `#id` links still reach it, and the editor's search finds it by either number |
+| `was:` | numbers this verse had before a merge renumbered it; the editor's search still finds it by them |
 
 **Merge** (editor button "Merge next verse in as the Telugu version"): the next verse's `hk`
 becomes this verse's `hk_te`, `dual` is switched on and the next verse is removed (its header and

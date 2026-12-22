@@ -161,34 +161,60 @@ def resolve(doc, entry_id: str):
     raise KeyError(entry_id)
 
 
-def merge_dual(doc, entry_id: str) -> dict:
-    """Fold the verse after `entry_id` into it as its Telugu version.
+def was_of(entry) -> list[str]:
+    """Numbers this verse had before a merge renumbered it; searches for them still find it."""
+    return [str(n) for n in (entry.get("was") or [])]
 
-    The next verse's hk becomes this verse's `hk_te` and `dual` is switched on. This verse keeps
-    its number, header and meanings (the other's are copied only where this verse has none). The
-    other verse is removed, but its id and number are kept in `merged`, so links and searches
-    for the old number still reach the merged verse.
+
+def merge_dual(doc, entry_id: str, absorb: list[str] | None = None, number: str | None = None) -> dict:
+    """Fold other verses into `entry_id` as its Telugu version.
+
+    `absorb` lists the verses to fold in, anywhere in the file (default: the verse right after).
+    Their hk, joined by a blank line in the order given, becomes this verse's `hk_te`, and `dual`
+    is switched on. This verse keeps its number (or takes `number`, remembering the old one in
+    `was`), its header and its meanings; the absorbed verses' header and meanings are copied only
+    where this verse has none. The absorbed verses are removed, but their ids and numbers are kept
+    in `merged`, so links and searches for the old numbers still reach the merged verse.
     """
     items = doc["items"]
-    i = next((n for n, it in enumerate(items) if it["id"] == entry_id), None)
-    if i is None:
+    index = {it["id"]: n for n, it in enumerate(items)}
+    if entry_id not in index:
         raise KeyError(entry_id)
-    a = items[i]
-    b = items[i + 1] if i + 1 < len(items) else None
-    if a["type"] != "verse" or b is None or b["type"] != "verse":
-        raise ValueError("a verse can only be merged with the verse right after it")
+    a = items[index[entry_id]]
+    if absorb is None:
+        n = index[entry_id] + 1
+        absorb = [items[n]["id"]] if n < len(items) else []
+    if not absorb or entry_id in absorb or len(set(absorb)) != len(absorb):
+        raise ValueError("name the verse(s) to fold in, other than this one")
+    bs = []
+    for i in absorb:
+        if i not in index:
+            raise KeyError(i)
+        bs.append(items[index[i]])
+    if a["type"] != "verse" or any(b["type"] != "verse" for b in bs):
+        raise ValueError("only verses can be merged")
     if str(a.get("hk_te") or "").strip():
         raise ValueError(f"{a.get('no') or a['id']} already has a Telugu version")
-    set_key(a, "hk_te", text(str(b.get("hk") or "")), after=("hk",))
+    set_key(a, "hk_te", text("\n\n".join(str(b.get("hk") or "").strip("\n") for b in bs if str(b.get("hk") or "").strip())), after=("hk",))
     set_key(a, "dual", True, after=("hk_te",))
     dropped = []
     for field in ("en", "te", "title"):
-        mine, theirs = str(a.get(field) or "").strip(), str(b.get(field) or "").strip()
-        if field != "title" and not mine and theirs:
-            a[field] = text(theirs)
-        elif theirs and theirs != mine:
-            dropped.append(field)
-    absorbed = [{"id": b["id"], "no": str(b.get("no") or "")}] + merged_of(b)
+        mine = str(a.get(field) or "").strip()
+        for b in bs:
+            theirs = str(b.get(field) or "").strip()
+            if field != "title" and not mine and theirs:
+                a[field] = text(theirs)
+                mine = theirs
+            elif theirs and theirs != mine and field not in dropped:
+                dropped.append(field)
+    absorbed = []
+    for b in bs:
+        absorbed += [{"id": b["id"], "no": str(b.get("no") or "")}] + merged_of(b)
     set_key(a, "merged", absorbed + merged_of(a), after=("dual",))
-    del items[i + 1]
-    return {"kept": a["id"], "absorbed": b["id"], "dropped": dropped}
+    if number is not None and number != str(a.get("no") or ""):
+        if str(a.get("no") or ""):
+            set_key(a, "was", [str(a["no"]), *was_of(a)], after=("no",))
+        set_key(a, "no", number, after=("id",))
+    gone = set(absorb)
+    doc["items"][:] = [it for it in items if it["id"] not in gone]
+    return {"kept": a["id"], "absorbed": list(absorb), "dropped": dropped}

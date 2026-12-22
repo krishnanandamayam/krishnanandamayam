@@ -57,7 +57,7 @@
     if ($('#f-issues').checked && !e.issues) return false;
     if ($('#f-dirty').checked && !e.uncommitted) return false;
     if (!q) return true;
-    const nos = [e.no, ...(e.merged || []).map((m) => m.no)];
+    const nos = [e.no, ...(e.was || []), ...(e.merged || []).map((m) => m.no)];
     const ids = [e.id, ...(e.merged || []).map((m) => m.id)];
     return nos.includes(q) || ids.includes(q) || e.label.toLowerCase().includes(q.toLowerCase()) || (/^\d/.test(q) && nos.some((n) => n.startsWith(q)));
   }

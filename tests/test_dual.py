@@ -54,7 +54,7 @@ def test_merge_moves_hk_into_hk_te_and_keeps_the_old_number():
     assert v["dual"] is True and store.is_dual(v)
     assert store.merged_of(v) == [{"id": "v1-2", "no": "1 (2)"}]
     assert [e["id"] for e in d["items"]] == ["v1", "v2"]
-    assert done["kept"] == "v1" and done["absorbed"] == "v1-2"
+    assert done["kept"] == "v1" and done["absorbed"] == ["v1-2"]
     assert "title" in done["dropped"]  # v1 has its own header, the other's is not copied
 
 
@@ -72,6 +72,18 @@ def test_merge_keys_sit_after_hk():
     store.merge_dual(d, "v1")
     keys = list(store.find(d, "v1").keys())
     assert keys.index("hk_te") == keys.index("hk") + 1 and keys.index("dual") == keys.index("hk_te") + 1
+
+
+def test_merge_can_take_several_verses_from_anywhere_and_renumber():
+    d = doc()
+    d["items"].append(store._yaml().load(StringIO("type: verse\nid: v3\nno: '3'\nhk: second part .\nen: Three\n")))
+    store.find(d, "v2")["hk"] = "first part ."
+    done = store.merge_dual(d, "v1-2", absorb=["v2", "v3"], number="1")
+    v = store.find(d, "v1-2")
+    assert str(v["hk_te"]) == "first part .\n\nsecond part ."
+    assert [m["id"] for m in store.merged_of(v)] == ["v2", "v3"]
+    assert v["no"] == "1" and store.was_of(v) == ["1 (2)"]
+    assert [e["id"] for e in d["items"]] == ["v1", "v1-2"] and done["absorbed"] == ["v2", "v3"]
 
 
 def test_merge_refuses_without_a_verse_after():
