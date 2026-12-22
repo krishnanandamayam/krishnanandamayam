@@ -325,6 +325,7 @@ items:
   - type: verse
     id: v6
     no: '6'
+    lang: te
     hk: |-
       rAmam zrIrAmam lokAn ramayantItirAmaH iti sArthaka nAmatAraka rAmam .
       kaikeyI nandanam kausalyAsutam, vaidehI vallabha dazaratha rAmam .
@@ -429,6 +430,7 @@ items:
   - type: verse
     id: v17
     no: '17'
+    lang: te
     hk: tejomayIm zrI mahAlakSmIm sarvazubhakAriNIm suzlokAm {zrIlam} jayAm zrI devIm, aSTaizvarya dAyinIm, vande viSNu vakSaH prakAza razmim, varadAm zrI vaiSNavIm ..
     en: 'O Sri Maha Lakshmi, mass of radiance, the cause of all good works, the giver of all wealth, who shines on the chest of Sri Maha Vishnu: protect me, Mother!'
     te: 'వెలుగులప్రోగు, అన్ని మంచి కార్యాలకు కారకురాలు, అన్ని ఐశ్వర్యాలనిచ్చే, శ్రీ మహా విష్ణువు హృదయంపై ప్రకాశించే శ్రీ మహాలక్ష్మి, నన్ను బ్రోచి రక్షింపు తల్లీ !'
@@ -850,6 +852,7 @@ items:
   - type: verse
     id: v53
     no: '53'
+    lang: te
     title: jaya maGgaLabharatavAkyam
     hk: '(anni zubhamulu kalagAlani civaragA yI {kriMdi} vidhamugA prArthiddAmu)'
     en: 'Victory and auspicious utterance of Bharat: Let us finally pray in this manner so that all auspiciousness may prevail.'
@@ -1179,6 +1182,7 @@ items:
   - type: verse
     id: v85
     no: '85'
+    lang: te
     hk: |-
       junnutinanivADu, kannEnaunananivADu.
       kannayya mannana lenivADu, dunna potukanna {kanikiSTuMDilan}..
@@ -1187,6 +1191,7 @@ items:
   - type: verse
     id: v86
     no: '86'
+    lang: te
     hk: |-
       zrI harinAma {saMkIrtanamanu} dhyAna pakvamau junnu valadannavADu,
       zrIharihara bhakti kanna minna leda nEr2uganivADu,
@@ -1197,6 +1202,7 @@ items:
   - type: verse
     id: v87
     no: '87'
+    lang: te
     hk: |-
       {calanamaMdugAni}, caJcalana{maMdu} gAni, caJcalAkSa bhogula{MdugAni}, caJcalamanaskula{MdugAni}, cakradhAri {cariMcaDEnnaDu}.
       {sarvopagatuMDayyun} nizcala bhaktacitta{maMdu nizcayaMbu ganuMDEllEDalan}..
@@ -1205,6 +1211,7 @@ items:
   - type: verse
     id: v88
     no: '88'
+    lang: te
     hk: 'kAntalu {kopiMci} aliginaveLa, svakAntulaina, zriyaHkAntulaina, zivAnIzulaina, tanavAraina, {tAmEMtavArainan}, paDatIpAdAkrAntulaurA mArgadarzakapuruSottama zrIkRSNA..'
     en: 'When beloved women grow indignant in sulking fury, be they the lords of radiance, the consorts of Sri (Lord Vishnu), the masters of Bhavani (Lord Shiva), or one''s own people - no matter how mighty and exalted they may be - they inevitably fall prostrate at the beloved''s feet, yielding in total submission! O beacon and guide, Supreme among men, Lord Sri Krishna!'
     te: 'ఈ గీతిక తెలుగు లోనే ఉన్నది'
@@ -1248,6 +1255,7 @@ items:
   - type: verse
     id: v93
     no: '93'
+    lang: te
     hk: |-
       satatamu saccidAnanda svarUpuDaina sAkSAt zrI kRSNa paramAtmaye nannu nirantaramu zrI kRSNapada dhyAna nimagnunigA {karuNiMpan}.
       sarvaloka prasiddha aSTaizvarya pUrvaka {divya saukhyaMbu lelanAku}? cAlu nAku I akhaNDaizvarya varaprasAdamu.
@@ -1297,6 +1305,7 @@ items:
   - type: verse
     id: v98
     no: '98'
+    lang: te
     title: DolAlAsyam
     hk: |-
       tanmayilAlI, tanmayinAtha devezAlAlI.
@@ -1361,6 +1370,7 @@ items:
   - type: verse
     id: v102
     no: '102'
+    lang: te
     title: bahurUpa zrIkRSNadhyAnam
     hk: |-
       oM tatsarvezam kaliyuga pratyakSa daivatam, harim sarvadam zrIveGkaTezam.
@@ -1565,6 +1575,7 @@ items:
   - type: verse
     id: v118
     no: '118'
+    lang: te
     title: (8) (a) nirmalatvam (zrIkRSNapadapIThikA)
     hk: |-
       nijam
@@ -1748,6 +1759,7 @@ items:
   - type: verse
     id: u1
     no: ''
+    lang: te
     title: manavi
     hk: |-
       cinmayAnanda zrIkRSNulu {anugrahiMci} tAnupaliki, yI ceta {vrAyiMci} nannu {tariMpacesitiri} .
