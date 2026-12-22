@@ -1773,25 +1773,23 @@ items:
       శ్రీ శ్రీ శ్రీ కృష్ణ - దాస సంవాదం: పూజ్యుడైన శ్రీకృష్ణ పరమాత్మకు మరియు ఆయన భక్తునికి (దాసునికి) మధ్య జరిగిన దివ్య సంభాషణ/ఆధ్యాత్మిక సంవాదము.
   - type: verse
     id: v135-1
-    no: 135 (1)
+    no: '135'
+    was:
+      - 135 (1)
     hk: |-
       oM.. tailAbhyaGgana, saugandha, zobhita zubhAGgam, divya dhavaLa vastrAbharaNa zikhipiJchadharam .
       janmadivase mAtRvAtsalya pUrvaka, samarpita, svAdhiSTha bhojana, santuSTa varSa traya bAlakam.
       jananI hastasthita, hrasvasthUla zarIra zrIkRSNam pazya parihAsam karomiti - he pInakAya kRSNa ! zlAghanIya ! sthiraciruhAsavadana !
       zrI bhagavAnuvAca - pathavihIna arbhaka .
       tavarakSaNArtham sadA laGghanodyukto'ham..
-    en: 'With oil massage, fragrant, adorned with auspicious limbs, wearing divine white garments and a peacock feather crown. On his birthday, with maternal affection, the mother offers him his favorite food, satisfied with her three-year-old child. Holding him in her hands, seeing his short and stout body, Sri Krishna with a playful smile, says: "O plump Krishna, you are praiseworthy!" The blessed Lord responds: "O helpless child, I am always prepared to protect you."'
-    te: |-
-      నువ్వుల నూనె అభ్యంగన స్నానముతో, సుగంధ పరిమళాలతో శోభిల్లే మంగళకరమైన శరీరము కలవాడు; దివ్యమైన తెల్లని వస్త్రములు, ఆభరణములు మరియు నెమలిపింఛమును ధరించినవాడు; తన జన్మదినోత్సవమున తల్లి యశోద ప్రేమతో, వాత్సల్యముతో సమర్పించిన అత్యంత రుచికరమైన భోజనమును ఆరగించి తృప్తి చెందిన మూడేళ్ల ముద్దుల బాలకృష్ణుడు.
-      తల్లి చేతిని పట్టుకుని నిల్చున్న, పొట్టిగా మరియు బొద్దుగా ముద్దులొలికే ఆ శ్రీకృష్ణుని చూసి దాసుడు చమత్కారంగా ఇలా పరిహాసము చేసెను: "ఓ బలిష్టమైన, బొద్దు శరీరము గల కృష్ణా! నీ రూపం ఎంత శ్లాఘనీయమైనదో కదా!"
-      దానికి ఏమాత్రం చలించని చిరునవ్వు చిందించే ముఖముతో ఆ శ్రీ భగవానుడు ఇలా పలికెను: "ఓ దారి తెలియని అమాయక బాలుడా (భక్తుడా)! నీ రక్షణ కొరకై సర్వవేళలా ఎటువంటి ఆపదనైనా దాటి దూకడానికి (లంఘించడానికి) నేను ఎల్లప్పుడూ సిద్ధంగా ఉన్నాను!"
-  - type: verse
-    id: v135-2
-    no: 135 (2)
-    hk: |-
+    hk_te: |-
       {tana muddula paTTiki mUDeMDlu niMDEnani muditayazoda, talaMTu posi bOddagutanayunalaMkariMci, vEnna pAyasamicci EttukOnimuddADi mur2iyu}
       {citra paTaMbu jUsi" bAluDu bahulAvu bAgu bAgani" nevarihasiMpa, "pathavihInA! nI vEpuDu pAhi ! yanna takSaNa rakSaNasaMga nenurikiparigiDuTakai kuDipAdamu sAci, sarvadAsiddhamugA nuMTi" nanE}
       {kSamAsiMdhuDanaMtadayAmayuDu devadevezuMDu nA hRdaya sthitabAlakRSNa vibhuDu, maMdasmitavadanuDai} ..
+    dual: true
+    merged:
+      - id: v135-2
+        no: 135 (2)
     en: 'With oil massage, fragrant, adorned with auspicious limbs, wearing divine white garments and a peacock feather crown. On his birthday, with maternal affection, the mother offers him his favorite food, satisfied with her three-year-old child. Holding him in her hands, seeing his short and stout body, Sri Krishna with a playful smile, says: "O plump Krishna, you are praiseworthy!" The blessed Lord responds: "O helpless child, I am always prepared to protect you."'
     te: |-
       నువ్వుల నూనె అభ్యంగన స్నానముతో, సుగంధ పరిమళాలతో శోభిల్లే మంగళకరమైన శరీరము కలవాడు; దివ్యమైన తెల్లని వస్త్రములు, ఆభరణములు మరియు నెమలిపింఛమును ధరించినవాడు; తన జన్మదినోత్సవమున తల్లి యశోద ప్రేమతో, వాత్సల్యముతో సమర్పించిన అత్యంత రుచికరమైన భోజనమును ఆరగించి తృప్తి చెందిన మూడేళ్ల ముద్దుల బాలకృష్ణుడు.
@@ -2021,48 +2019,6 @@ items:
       zrInRsimha kizoram, brahmANDa kizoram, sadAvande, mokSadam me zrI kRSNam vizva kizoram ..
     en: "Salutations always to you, Mukunda who reclines on a banyan leaf, Lord Sri Krishna, who gives liberation, Muralimohana: to the gopa boy, the son of Vasudeva, the beloved child of Yashoda Devi, the enchanting boy, the son of Nanda, the young lion cub, the cowherd, the tender little one, who delights with games and songs, the small embodiment of love, who sings and dances, who roams Brindavan, the little darling who gave the bliss of Brahman through the Rasa Lila, and who alone, the fondly loved child, remained in all the worlds at the end of dissolution."
     te: 'గోపబాలుడు, వసుదేవ సుతుడు, యశోదాదేవి ముద్దుబిడ్డ, నందుని కుమారుడైన ముగ్ధబాలునికి, చిన్న సింహంపిల్ల, ఆవుల కాపరి, కోమలమైన చిన్నారి, ఆటపాటలతో మురిపించే, ప్రేమైక చిరుమూర్తి, పాటలు పాడే, నృత్యము నాడే, బృందావనవిహారి, రాసలీలద్వారా బ్రహ్మానందం పంచిన బుజ్జిబాబు, అన్నిలోకాలలో, ప్రళయాంతంలో, నిల్చిన ఏకైక ముద్దులమురిపాల బాల ముకుంద వటపత్రశాయీ! శ్రీకృష్ణ ప్రభో, మోక్షమిచ్చే మురళీ మోహనా, వందనం నీకెల్లపుడూ!'
-  - type: verse
-    id: v151
-    no: '151'
-    title: zrI kRSNa tattva prakAzakam
-    hk: |-
-      nanukOlturubhaktulu, {sadAtapasvisAMba} zivunigA, {zivapaMcAkSarito}.
-      nArAyaNASTAkSaryupAsakulu, viSNubhaktulu, tArakarAmadhyAnadhanyulu
-      zrIrAma zaraNAgatul tattvajJulu, nA nitya satyavizvamaya zrIkRSNunigA vAsu
-      deva dvAdazAkSari {japiMci tariMtu}, rituruliSTadevatAvigrahunigan..
-
-
-      sarvadevAzritulan samamuga cUtunu, sarvamamarci {saMtasapar2acEda} .
-      Artulu pazcAttAptulai, sthiracittulE,
-      "sarvezvarA mAtappulu {manniMpumu}.
-      nIve dikka"ni, OkamAr2annacAlu, abhayamicci Adukuni .
-      sarvasaubhAgyamulu, {janmAMtamuna}, {mokSasAyujyamOsaMgEda},
-      {nizcayaMbugan}, bhaktavazyuDanai..
-    en: O Lord Krishna, the devotees worship You always as Samba Shiva, with Shiva's Panchakshara mantra. Narayana's mantra worshippers, Vishnu devotees, and those blessed with Tarak Rama meditation have surrendered to Sri Rama's shelter. Those who know the truth, eternal and universal, worship You as Sri Krishna, chanting Vasudeva's twelve-syllable mantra, while also honoring their chosen deity. I see the peace of all divine beings, dedicating everything and bringing joy. Those with wounded hearts, filled with remorse, becoming steady-minded, O Supreme Lord, please forgive our mistakes. You are our sole refuge. Just one glance is enough. Grant us fearlessness and protection. You will bestow all auspiciousness, throughout life and ultimately liberation and divine union, this I firmly believe, for You are controlled by devotion.
-    te: 'ఈ గీతిక తెలుగు లోనే ఉన్నది'
-  - type: verse
-    id: v152
-    no: '152'
-    title: zrIkRSNa amRtopadezam - {aMtyAdezam}
-    hk: |-
-      nenu bhaktavazyuDanu, dhyAnamArgasulabhalabhyuDanu, veda, dAna, yajJa, japa, tapo, karmAnuSThAnAdi, bahuvidhamulugA {nannArAdhiMcu} {bhaktulaMdari} nI {karuNiMtunu}, vAri hRdayame, nAnijamaina zAzvatanivAsamu.
-      {zivapaMcAkSarI} {maMtropAsanadvArA}, nityatapasvisadAziva svarUpunigA, viSNu aSTAkSarIto, nAkaLyANamarUpamaina zrI lakSmi nArAyaNunigA, {tArakarAmamaMtramuto},
-      dazAvatAramulalo AdarzapuruSAvatAruDaina zrIrAmunigA, vAsudevadvAdazAkSarIto - vizvarUpa zrIkRSNunigA, leka, mare itara iSTa devatA vigrahunigA {nAmagAnaMcesinA},
-      {ArAdhiMcinA}, sarvadAprasannuDanu, kAni, Oka svarUpunigA {ArAdhiMci}, marorUpamunu {dveSiMcu}, {ahaMkArulu} athogatipAlauduru.
-      {bhaktulaMdaruku}, amRta bIjamainatOmmidi akSaramulasamudAyamaina - “navAkSari”
-      oM zrI zivarAmakRSNAya namaH..
-      {anumaMtramunu} {prasAdiMcucunnAnu}.
-      {upAsiMci}, mokSasAdhakulaudurugAka!!!
-      gamanika : nArAyaNuDanna nIru nivAsamugAgalavADani arthamu, zrI mahAviSNuvani
-      cEbuduru.
-      satyame vIrini, {divyamaMgaLavigrahuDagu}, sarvaloka {aMtya} praLayakAlamuna, vaTapatrazAyigA, krIDA bAlakRSNarUpunigA {vinodiMcu}, sarvasarvezvaruDu, zAzvatuDagu zrIzrI kRSNa paramAtmagA {grahiMpadagunu}.
-      zrImannArAyaNa aSTAkSarI {maMtropAsana} bahuprItikaramu
-    en: |-
-      Sri Krishna’s divine and binding Guidance: I am controlled by devotion, easily accessible through meditation's path. Through Vedic practices, donations, sacrifices, chanting, penance, and ritual performances, I will show compassion to all devotees who worship me in numerous ways, and their heart is truly my eternal dwelling place.
-      Through various paths of mantra worship, one can approach the Divine in multiple forms: As Sadashiva, the eternal ascetic; As Vishnu with the eight-syllable mantra; As Sri Lakshmi Narayana, embodying auspiciousness; As Sri Rama, the ideal avatar in the ten divine incarnations; As Sri Krishna, the universal form with the twelve-syllable Vasudeva mantra; Or through any chosen deity's form.
-      However, a word of caution: those who worship one divine form while despising another, driven by ego, will fall into lower spiritual states. The text offers a profound nine-syllable mantra (Navakshari): OM SRI SHIVARAMAKRISHNAYA NAMAH.
-      The ultimate guidance is to worship with devotion, seeking liberation.
-    te: 'ఈ గీతిక తెలుగు లోనే ఉన్నది'
   - type: section
     id: s26
     hk: zrI kRSNAnugrahavaram
@@ -2077,6 +2033,38 @@ items:
       samadarziraham, mayAzritassarva rakSakam ca kalausmaraNekamAtreNAbhayam, dadAmi, ihaloke sarvasampadAm, janmAnte zAzvata sAyujyam, bhaktavazyoham sadA.
       uttamam iSTa devatArAdhanam, narakapradam, parapakSadveSam, kurubhakti yogAbhAyAsam, zreyomokSArtham nityam .
       zivarAma kRSNAya namaH iti, mayAdatta, amRtabIja, navAkSarI japam, sarvo tkRSTam sarvamantrasAram ca zAntiH kaivalyadam ..
+    hk_te: |-
+      nanukOlturubhaktulu, {sadAtapasvisAMba} zivunigA, {zivapaMcAkSarito}.
+      nArAyaNASTAkSaryupAsakulu, viSNubhaktulu, tArakarAmadhyAnadhanyulu
+      zrIrAma zaraNAgatul tattvajJulu, nA nitya satyavizvamaya zrIkRSNunigA vAsu
+      deva dvAdazAkSari {japiMci tariMtu}, rituruliSTadevatAvigrahunigan..
+
+
+      sarvadevAzritulan samamuga cUtunu, sarvamamarci {saMtasapar2acEda} .
+      Artulu pazcAttAptulai, sthiracittulE,
+      "sarvezvarA mAtappulu {manniMpumu}.
+      nIve dikka"ni, OkamAr2annacAlu, abhayamicci Adukuni .
+      sarvasaubhAgyamulu, {janmAMtamuna}, {mokSasAyujyamOsaMgEda},
+      {nizcayaMbugan}, bhaktavazyuDanai..
+
+      nenu bhaktavazyuDanu, dhyAnamArgasulabhalabhyuDanu, veda, dAna, yajJa, japa, tapo, karmAnuSThAnAdi, bahuvidhamulugA {nannArAdhiMcu} {bhaktulaMdari} nI {karuNiMtunu}, vAri hRdayame, nAnijamaina zAzvatanivAsamu.
+      {zivapaMcAkSarI} {maMtropAsanadvArA}, nityatapasvisadAziva svarUpunigA, viSNu aSTAkSarIto, nAkaLyANamarUpamaina zrI lakSmi nArAyaNunigA, {tArakarAmamaMtramuto},
+      dazAvatAramulalo AdarzapuruSAvatAruDaina zrIrAmunigA, vAsudevadvAdazAkSarIto - vizvarUpa zrIkRSNunigA, leka, mare itara iSTa devatA vigrahunigA {nAmagAnaMcesinA},
+      {ArAdhiMcinA}, sarvadAprasannuDanu, kAni, Oka svarUpunigA {ArAdhiMci}, marorUpamunu {dveSiMcu}, {ahaMkArulu} athogatipAlauduru.
+      {bhaktulaMdaruku}, amRta bIjamainatOmmidi akSaramulasamudAyamaina - “navAkSari”
+      oM zrI zivarAmakRSNAya namaH..
+      {anumaMtramunu} {prasAdiMcucunnAnu}.
+      {upAsiMci}, mokSasAdhakulaudurugAka!!!
+      gamanika : nArAyaNuDanna nIru nivAsamugAgalavADani arthamu, zrI mahAviSNuvani
+      cEbuduru.
+      satyame vIrini, {divyamaMgaLavigrahuDagu}, sarvaloka {aMtya} praLayakAlamuna, vaTapatrazAyigA, krIDA bAlakRSNarUpunigA {vinodiMcu}, sarvasarvezvaruDu, zAzvatuDagu zrIzrI kRSNa paramAtmagA {grahiMpadagunu}.
+      zrImannArAyaNa aSTAkSarI {maMtropAsana} bahuprItikaramu
+    dual: true
+    merged:
+      - id: v151
+        no: '151'
+      - id: v152
+        no: '152'
     en: Om, My devotees meditate on me as Shiva, Vishnu, Sri Rama as the Cosmic Form, Universal Being, Divine Auspicious Embodiment, Sri Krishna, and Gayatri in many divine forms. Those who worship Shiva's Five-Syllable Mantra, Narayana's Eight-Syllable Mantra, Taraka Rama, Vasudeva, Twelve-Syllable Mantras. I am equal-minded, a protector of those who seek me. By merely remembering me in Kali Yuga, I grant Fearlessness, All prosperity in this world, and Eternal liberation at life's end. The supreme worship of chosen deities Prevents hell, Avoids enmity toward others, and Cultivates devotion and yoga. For ultimate spiritual liberation, salutations to Shiva, Rama, Krishna! I offer the immortal seed, The Nine-Syllable Japa, and The essence of all mantras, Bringing peace and ultimate liberation.
     te: |-
       నా నిజభక్తులు నన్ను శివుడిగా, విష్ణువుగా, శ్రీరాముడిగా, విశ్వరూప విశ్వమయుడిగా, దివ్యమంగళ విగ్రహుడైన శ్రీకృష్ణుడిగా, గాయత్రిగా - ఇలా అనేక రూపములలో ధ్యానిస్తుంటారు. శివ పంచాక్షరి (ఓం నమః శివాయ), నారాయణ అష్టాక్షరి (ఓం నమో నారాయణాయ), తారక రామ మంత్రం (శ్రీరామ జయరామ జయజయ రామ), వాసుదేవ ద్వాదశాక్షరి (ఓం నమో భగవతే వాసుదేవాయ) మొదలైన దివ్య మంత్రాలతో ఉపాసన చేసే భక్తులందరినీ నేను సమదృష్టితో చూస్తాను (సమదర్శిని).
