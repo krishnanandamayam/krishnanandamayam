@@ -29,7 +29,8 @@ EDITOR = ROOT / "tools" / "editor"
 FLAGS = ROOT / "data" / "flags.toml"
 LINT_OK = ROOT / "data" / "lint-ok.toml"
 LOCK = threading.Lock()  # one writer / one Aksharamukha call at a time
-FIELDS = ("title", "hk", "en", "te", "text")
+FIELDS = ("title", "hk", "hk_te", "en", "te", "text", "telugu", "dual")
+FLAGS_ = {"telugu": ("lang", "te"), "dual": ("dual", True)}  # editor switch -> key in the file
 
 
 # ---------------------------------------------------------------------------------------------
@@ -97,9 +98,11 @@ def committed_entries() -> dict[str, dict]:
 
 def fields_of(e) -> dict[str, str]:
     """The editable fields of an entry. Every verse has a header slot, filled or not."""
-    out = {k: str(e.get(k) or "") for k in FIELDS if k in e}
+    out = {k: str(e.get(k) or "") for k in ("title", "hk", "hk_te", "en", "te", "text") if k in e}
     if e["type"] == "verse":
-        out = {"title": str(e.get("title") or ""), **out}
+        out = {"title": str(e.get("title") or ""), "hk_te": str(e.get("hk_te") or ""), **out}
+        out["telugu"] = "1" if store.is_telugu(e) else ""
+        out["dual"] = "1" if e.get("dual") else ""
     return out
 
 
@@ -122,7 +125,7 @@ def lint(entry_id: str, text: str) -> list[str]:
 
 
 def label_of(e) -> str:
-    body = str(e.get("title") or e.get("hk") or e.get("text") or "")
+    body = str(e.get("title") or e.get("hk") or e.get("hk_te") or e.get("text") or "")
     return re.sub(r"\s+", " ", body)[:60]
 
 
@@ -146,6 +149,8 @@ def api_entries():
 
 def _row(e, group, head, marked):
     issues = lint(e["id"], str(e["hk"])) if e.get("hk") else []
+    if e.get("hk_te"):
+        issues += lint(e["id"], str(e["hk_te"]))
     if e.get("title"):
         issues += lint(e["id"], str(e["title"]))
     if e["type"] == "verse" and not str(e.get("en") or "").strip():
@@ -157,6 +162,7 @@ def _row(e, group, head, marked):
         "id": e["id"],
         "type": e["type"],
         "no": e.get("no", ""),
+        "merged": store.merged_of(e),  # the verses folded into this one: their numbers still find it
         "label": label_of(e),
         "group": group,
         "issues": len(issues),
@@ -166,12 +172,15 @@ def _row(e, group, head, marked):
 
 def api_entry(entry_id: str):
     doc = store.load()
-    e = store.find(doc, entry_id)
+    e = store.resolve(doc, entry_id)  # an old id from a merge lands on the merged verse
+    entry_id = e["id"]
     head = committed_entries().get(entry_id)
     return {
         "id": e["id"],
         "type": e["type"],
         "no": e.get("no", ""),
+        "merged": store.merged_of(e),
+        "nextIsVerse": _next_is_verse(doc, entry_id),
         "fields": fields_of(e),
         "committed": head,
         "sourceTelugu": SOURCE_TE.get(entry_id, ""),
@@ -179,13 +188,21 @@ def api_entry(entry_id: str):
     }
 
 
+def _next_is_verse(doc, entry_id: str) -> bool:
+    items = doc["items"]
+    i = next((n for n, it in enumerate(items) if it["id"] == entry_id), None)
+    return i is not None and items[i]["type"] == "verse" and i + 1 < len(items) and items[i + 1]["type"] == "verse"
+
+
 def api_preview(body):
     hk = str(body.get("hk", ""))
     script = body.get("script") or "telugu"
     if script not in render.config()["by_id"]:
         raise KeyError(script)
+    # Telugu text is always shown in the saraLa form, whatever the reader's switch says
+    mode = "saraLa" if body.get("telugu") else body.get("mode") or "zuddha"
     with LOCK:
-        spans = render.render_spans(hk, script, body.get("mode") or "zuddha")
+        spans = render.render_spans(hk, script, mode)
         sarala_te = render.render(hk, "telugu", "saraLa")
     title = str(body.get("title", ""))
     with LOCK:
@@ -229,20 +246,27 @@ def _apply(doc, entry_id: str, body) -> list[str]:
     danda. A meaning in the wrong language is refused (ValueError) before anything is written."""
     e = store.find(doc, entry_id)
     changed = []
+    have = fields_of(e)
     for k in FIELDS:
-        if k not in body or k not in fields_of(e):
+        if k not in body or k not in have:
             continue
         new = str(body[k]).replace("\r\n", "\n").strip("\n")
-        if k == "hk":
+        if k in ("hk", "hk_te"):
             new = HK.dot_dandas(new)  # dandas are written . and .., never | and ||
             if e.get("type") == "verse":
                 new = HK.break_lines(new)  # one line of the verse per line of text
-        if str(e.get(k) or "") == new:
+        if have[k] == new:
             continue
         if why := store.wrong_language(k, new):
             raise ValueError(f"{e.get('no') or entry_id}: {why}")
         if k == "title":
             store.set_title(e, new)
+        elif k in FLAGS_:
+            key, on = FLAGS_[k]
+            where = ("no", "id") if key == "lang" else ("hk_te", "hk", "title", "no", "id")
+            store.set_key(e, key, on if new else None, after=where)
+        elif k == "hk_te":
+            store.set_key(e, k, store.text(new) if new else None, after=("hk",))
         else:
             e[k] = store.text(new)
         changed.append(k)
@@ -270,6 +294,16 @@ def api_save_all(body):
             store.save(doc)
             build.build(quiet=True)
     return {"saved": saved, "git": git_summary()}
+
+
+def api_merge(body):
+    """Fold the verse after this one into it as its Telugu version (see store.merge_dual)."""
+    with LOCK:
+        doc = store.load()
+        done = store.merge_dual(doc, str(body.get("id", "")))
+        store.save(doc)
+        build.build(quiet=True)
+    return {"merged": done, "git": git_summary()}
 
 
 def api_add_block(body):
@@ -374,6 +408,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(api_preview(body))
             if path == "/api/preview-prose":
                 return self._json(api_preview_prose(body))
+            if path == "/api/merge":
+                return self._json(api_merge(body))
             if path == "/api/save-all":
                 return self._json(api_save_all(body))
             if path.startswith("/api/entry/"):

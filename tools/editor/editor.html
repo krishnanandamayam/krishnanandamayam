@@ -68,6 +68,25 @@
           </div>
         </div>
         <div id="preview" class="preview"></div>
+        <p id="pv-note" class="muted small" hidden>Telugu verse: always shown in the సరళ form, whatever the buttons above say.</p>
+
+        <div id="mode-wrap" class="mode-row">
+          <label><input type="checkbox" id="telugu"> Telugu verse <span class="muted">— this verse is in Telugu: tagged తెలుగు, always shown in the సరళ form</span></label>
+          <label><input type="checkbox" id="dual"> Dual <span class="muted">— Sanskrit above, Telugu version beside it (Telugu script only)</span></label>
+          <button type="button" id="merge" title="The next verse’s text becomes this verse’s Telugu version; the next verse is removed, but its number and link keep working">Merge next verse in as the Telugu version</button>
+        </div>
+        <div id="te-hk-wrap" hidden>
+          <label class="lbl" for="hk_te">Telugu version (HK) <span class="muted">— shown beside the Sanskrit; kept in the file even when Dual is off</span></label>
+          <div class="hk-box">
+            <textarea id="hk_te" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>
+          </div>
+          <div id="zuddha-hint-te" class="hint-row" hidden>
+            <span>Not in శుద్ధ form.</span>
+            <button type="button" id="normalize-te">Normalize (to_zuddha)</button>
+          </div>
+          <ul id="issues-te" class="issues"></ul>
+          <div id="preview-te" class="preview"></div>
+        </div>
       </div>
 
       <div id="text-wrap" hidden>

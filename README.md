@@ -39,6 +39,22 @@ A verse can carry its own header in a `title:` field (HK), separate from the ver
 `hk:`. It is shown above the verse and listed in Contents under its section. In the editor it is
 the "Header (HK)" box; leave it empty for a verse without one.
 
+## Dual and Telugu verses
+
+Some verses are in Telugu, and some exist in Sanskrit and in a Telugu version. Each is a switch
+on the verse in the editor (under the rendition box); the file records it in optional keys:
+
+| key | meaning |
+|---|---|
+| `lang: te` | a Telugu verse (its `hk` is Telugu). Tagged తెలుగు on the page, and **always shown in the saraLa form**, whatever the saraLa/శుద్ధ buttons say; in other scripts it is the Telugu text in that script |
+| `hk_te:` | the Telugu version of a dual verse (HK, stored in zuddha like every `hk`); `hk` stays the Sanskrit |
+| `dual: true` | show `hk_te` beside `hk`, side by side in **Telugu script only**; every other script shows only `hk`. With a dual verse whose `hk` is empty (Sanskrit not entered yet) other scripts show nothing. Turn it off and `hk_te` stays in the file |
+| `merged:` | the verses folded into this one (`id` and `no`); their old numbers and `#id` links still reach it, and the editor's search finds it by either number |
+
+**Merge** (editor button "Merge next verse in as the Telugu version"): the next verse's `hk`
+becomes this verse's `hk_te`, `dual` is switched on and the next verse is removed (its header and
+meanings are kept only where this verse has none). It is one write; `git` can undo it.
+
 ## Sanskrit inside English (or Telugu) prose
 
 In a preface paragraph or a meaning, put Harvard-Kyoto between dollar signs, the way inline
