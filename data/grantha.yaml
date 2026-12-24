@@ -2190,28 +2190,19 @@ items:
   - type: verse
     id: v160-0
     no: 160 (0)
-    hk: |-
-      zrI kRSNasAyijyaprAptiki eDaDugulu
-      a - zrI kRSNasAyujyasAdhanAsaGkalpam
-      A - zrI kRSNa bhaginizrIdurgAmAtApAdAkrAntam
-      i - zrI kRSNa lIlAgAna kIrtanam
-      I - zrI kRSNapaJcAyatanapUjA
-      u - zrI kRSNa mArgAnusaraNam
-      U - zrI kRSNa AtmAnusandhAnam
-      R - zrI kRSNAnugrahaprAptidvArA
-      zrI kRSNasAyujyasiddhiH
+    hk: |
     en: ''
     te: ''
   - type: verse
     id: v160-1
     no: 160 (1)
-    title: a) zrI kRSNasAyujvasiddhikarasaptapadi
+    title: a) zrI kRSNasAyujyasAdhanAsaGkalpam
     hk: |-
-      zrI kRSNasAyujyasAdhanAsaGkalpam mamopAttaduritakSayadvArA, sarvezazrIkRSNa prItyartham
-      oM heramba, himajA, himAMzuzekharaziva,
-      hiraNyagarbhahiriNmayIzanArAyaNapariveSTita,
-      zrI kRSNapaJcAyatanapUjAGkariSye
-      zrI kRSNammukhyam pUjayAmi
+      mamopAttaduritakSayadvArA, sarvezazrIkRSNa prItyartham
+      oM heramba, himajA, himAMzuzekhara ziva,
+      hiraNyagarbha hiriNmayIza nArAyaNa pariveSTita,
+      zrI kRSNapaJcAyatanapUjAm kariSye
+      zrI kRSNam mukhyam pUjayAmi
       zrI kRSNasAyujyArtham, zrI kRSNAnugrahAnusAram
       zrI kRSNAnujjayA.
     en: |-
@@ -2249,25 +2240,26 @@ items:
   - type: verse
     id: v160-2
     no: 160 (2)
-    title: A) zrI kRSNabhagini yogamAya zrI durgAmAtApAdAkrAntam
+    title: A) zrI kRSNabhaginI yogamAyA zrI durgAmAtA pAdAkrAntam
     hk: |-
       oM..
       vandevizvamAtaram, vizvezvarahRda
-      yezvarIm, vizvasundarIMvizAlAkSIm, vande.
-      vandevizvazreyadAm, vizvarakSaDAm
+      yezvarIm, vizvasundarIm vizAlAkSIm, vande.
+      vande vizvazreyadAm, vizvarakSadAm
       zivAm, zivAnIm, vizAradAm, vande,
       vaiSNavIm, vizvavaradAm!
-      vande, vizvarUpa, sAyujyadamamArAdhya zrI kRSNa
-      sodarIm, yogamAyAm zrI durgAdevIm, vande,
-      vande vidyAdharIm, sarvamaGgaLakarIm, sandhyAde
-      vIm, mamasarva rogahariNiJca, vande me, yIpsitassarvadAm..
+      vande, vizvarUpa, sAyujyada mamArAdhya zrI kRSNa
+      sodarIm, yogamAyAm zrI durgAdevIm, vande.
+      vande vidyAdharIm, sarvamaGgaLakarIm, sandhyAdevIm, mamasarva rogahariNim ca, vande me, yIpsitassarvadAm..
     en: ''
     te: ''
   - type: verse
     id: v160-3
     no: 160 (3)
-    title: i) zrI kRSNa lIlAkIrtanam
+    lang: te
+    title: i) zrI kRSNa lIlAgAna kIrtanam
     hk: |-
+      pallavi..
       oM harikRSNA.
       harekRSNA.
       namokRSNA.
@@ -2275,7 +2267,7 @@ items:
       zizu kRSNA.
       mAnasacora kRSNA..
       bAlakRSNA.
-      krIDAkRSNA..
+      krIDAkRSNA.
       nandakRSNA.
       yazodAnanda kRSNA ..
       muddu kRSNA.
@@ -2283,14 +2275,14 @@ items:
       gopIkRSNA.
       gopAla kRSNA..
       kALIyavaradAkRSNA.
-      kAmitArdhada zrIkRSNA..
+      kAmitArthada zrIkRSNA..
       muraLI kRSA.
       mugdhamanohara zrIkRSNa..
       nATya kRSNA.
       naTvara kRSNA..
       naLinI kRSNA.
       nagadhara kRSNA..
-      vamzIkRSNA.
+      vaMzIkRSNA.
       mohana kRSNA..
       bRndA kRSNA.
       rAsalIlA kRSNA..
@@ -2316,19 +2308,19 @@ items:
     title: I) zrI kRSNa paJcAyatanapUjA
     hk: |-
       1)tam zrI karam sarvakAryanirvighnakaram
-      gaNezaJca gajAnanam.
+      gaNezam ca gajAnanam.
       zazivarNam, ekadantam herambam, zrI kRSNapriyam,
       prathamam namAmi..
-      2)zivAMzaktim zrI durgAm zrI devIm
+      2)zivAm zaktim zrI durgAm zrI devIm
       vidyAdharIm sarvamaGgaLAm.
-      nArAyaNIm nityAnandakarIm kRSNAm jagadambAnnamostute..
-      3) razmimantam vivasvantam sahasramsum
+      nArAyaNIm nityAnandakarIm kRSNAm jagadambAm namostute..
+      3) razmImantam vivasvantam sahasrAMzum
       ravim raudrAdityam ca divAkaram.
       savitAruNArogyAdhipam bhAskaram sUryam, tam.
       zrI kRSNa nirdezita gagana vihArim,
       sadAnamAmi zrIrAma bhakta hanumadgurum grahAdhipam.
-      sandhyAkAle trimurtisthAvaram gAyatrIdharam, karmasAkSim ca pratyakSadaivatam..
-      4) satidharam phaNidharam zUladharam jaTA jUTa dharam ca gaGgAdharam vizvam bharam.
+      sandhyAkAle trimurtisthAvaram gAyatrIdharam, karmasAkSim ca pratyakSa daivatam..
+      4) satidharam phaNidharam zUladharam jaTAjUTadharam ca gaGgAdharam vizvambharam.
       zazidharam sampatkaram layakaram zivam vande, sadAzrI kRSNArAdhakam muktidam..
       5) rAdhezAya vizvamaGgaLa viSNurupa darzanapradAya
       zrI lakSmInArAyaNAya sadAbhakta varadAya ca vande, vaTapatrazayana, vizvamohana mugdhabAlAya, lIlAvinoda vAsudeva zrIkRSNAya, vizvarupAya, gItAyoga pradAya, sAyUjyadAya namonamaH
@@ -2339,19 +2331,14 @@ items:
     no: 160 (5)
     title: u) zrI kRSNa caitanyam (zrI kRSNa margAnusaraNam)
     hk: |-
-      1a) prema — samabhAvamu — dInaseva
-
-      oM .
-
+      oM ..
       prema zrIkRSNapratirUpam
-      anantakSamAkaruNAdAnaguNasammelanam .
+      ananta kSamA karuNA dAna guNa sammeLanam .
 
       premNaH paramArthaH sarvajanasamabhAvaH .
 
       sarvAntaryAmiNam zrIkRSNam anupazya .
       dInasevAnirato bhava ..
-
-      1A) vyaktipUja — vinayamu
 
       paramezam zrIkRSNam vinA
       vyaktipUjArtham svalAbhArtham ca
@@ -2537,9 +2524,9 @@ items:
     title: muktAyamAna mukundamAlA
     hk: |-
       aho! atyadbhutam, AhlAdakaram, varNanAtIta manollAsakaram .
-      ariSaDvargAdi sarvarogaripuharam
+      ariSaDvargAdi sarvaroga ripuharam
       ajJAnAndhavinAzakaram .
-      zubhakaram zAntikaram, bhaktijJAna vairAgya uddIpanakaram, Ananda nandadam .
+      zubhakaram zAntikaram, bhakti jJAna vairAgya uddIpanakaram, Ananda nandadam .
       zrIkRSNa smitavadana divyamanodarzanam
       sAdhyam zrIkRSNadhyAna pUrvaka zaraNA gatidvArA, sarvadam ante zrIkRSNa sAyujyakaram
     en: Ah! What an unprecedented sight! Joy in the heart, an indescribable contentment; it destroys the six hostile faults, our enemies, and the darkness called ignorance within, brings good, peace, devotion and knowledge, destroys infatuations and gives endless joy. Through meditation, with a focused mind, the divine vision of Lord Sri Krishna has become possible mentally. Endless crores of salutations to Sri Krishna.
@@ -2548,9 +2535,9 @@ items:
     id: v162
     no: '162'
     hk: |-
-      aNvAdi brahma brahmANDaparyantam zrIkRSNAjJAnuvartiH sRSTissarvam, zrIkRSNamayam zrIkRSNAntargataJca..
-      tasyakiJcida vivyartham nAsti .
-      tasyakiJcidapi akRSNannAsti ..
+      aNvAdi brahma brahmANDaparyantam zrIkRSNAjJAnuvartiH sRSTissarvam, zrIkRSNamayam zrIkRSNAntargatam ca..
+      tasyakiJcidapi vyartham nAsti .
+      tasyakiJcidapi akRSNam nAsti ..
     en: From the atom up to Brahma the creator, all universes must follow Sri Krishna's command! Everything is Sri Krishna! Sri Krishna is in everything. Nothing is useless, because there is nothing anywhere that is not or is other than Krishna.
     te: 'అణువు మొదలు సృష్టికర్త బ్రహ్మ సహితముగా సర్వ విశ్వములు శ్రీకృష్ణుని ఆజ్ఞకు లోబడి నడుచుకోవలసినవే! అన్నీ శ్రీకృష్ణుడే! అన్నిటా శ్రీకృష్ణుడే. ఏదీ పనికిమాలినది కాదు, ఎందువల్లనంటే కృష్ణుడు కానిది, లేనిది ఏదీ ఎక్కడా లేదు.'
   - type: verse
@@ -2559,8 +2546,8 @@ items:
     hk: |-
       oM namAmi kRSNam nanda nandanam navanItacoram, nagadharam nAgazayanam zrIkRSNam .
       praNamAmi, kRSNam pArthasArathim pAJcajanyapANim,
-      payaH priyam caparandhAmam zrIkRSNam.
-      vandeharnizam kRSNam, viSNum vizvavaradam zrIkRSNam .
+      payaH priyam ca parandhAmam zrIkRSNam.
+      vande'harnizam kRSNam, viSNum vizvavaradam zrIkRSNam .
       bhajAmi bhavabhayaharam, bhaktavaradam
       muktipradam zrIkRSNam ..
     en: 'I bow to Sri Krishna, who gives liberation: the son of Nanda, the butter thief, who carried Mount Govardhana, who holds the conch, who reclines on Shesha, the charioteer of Arjuna, the joyful form who loves milk, Vishnu who rules and protects all the worlds, who removes the fear of worldly life and grants boons to devotees.'
@@ -2568,21 +2555,23 @@ items:
   - type: verse
     id: v164
     no: '164'
+    lang: te
     hk: |-
       zrIkRSNuDu sarvAnanda nidhAnamu, sadA Ananda dhAmamu .
       zrIkRSNuni, nirdezamu sarvarasarAgaramya manoharamu.
       mokSakAma darzitamu .
-      sarve sarvadA sarvavidha Azrita mandAramu! bhaktA bhISTapradadaivatamu sarvadA, sarvavarada sAyujyada satyanArAyaNa, lIlA bAla vinoda bharatimu.
-      zrIkRSNahAsaprakAzatejo mayamu, bhaktimukti kArakamu..
+      sarve sarvadA sarvavidha Azrita mandAramu!
+      bhaktAbhISTa prada daivatamu sarvadA, sarvavarada sAyujyada satyanArAyaNa, lIlA bAla vinoda bharatimu.
+      zrIkRSNahAsamu prakAzatejo mayamu, bhaktimukti kArakamu..
     en: Sri Krishna is the treasure of all joy, the abode of eternal bliss. Sri Krishna's guidance is delightful to the heart, charming with every rasa and raga, and it shows the way to those who desire liberation. For all who take refuge, at all times and in every way, he is a mandara tree. He is the God who always grants devotees' wishes, the giver of every boon, the giver of union with him, Satyanarayana, full of the play and delight of his childhood sports. He is radiant with the light of Sri Krishna's smile, the cause of devotion and liberation.
     te: 'ఈ గీతిక తెలుగు లోనే ఉన్నది'
   - type: verse
     id: v165
     no: '165'
+    lang: te
     title: zrIkRSNuni govinodamu
     hk: |-
-      tAnOkatuvvAyi vIpunEkki rayyi rayyina gantulu veyiJcucu, cilipi ceSTalu ceyuveLa, verOka legadUDa allaricedamu
-      ramma"ni saigagA, tana kuDipAdamu nAku cuNDa, tanapai kONDEmulu gopakAntalu cEppagA-kopiJcina yazodamma tananu mandalimpagA
+      tAnOkatuvvAyi vIpunEkki rayyi rayyina gantulu veyiJcucu, cilipi ceSTalu ceyuveLa, verOka legadUDa "allaricedamu ramma"ni saigagA, tana kuDipAdamu nAku cuNDa, tanapai kONDEmulu gopakAntalu cEppagA-kopiJcina yazodamma tananu mandalimpagA
       nizzabdamugA nundunani, kapaTa zapathamugA tarjanini, cirupEdavulapai niDu, muddulu mUTagaTTu cinni gopAluni ciguruTAkuvaNTi
       cinnAri ciTTElaraceyi, abhayahastamai, sadA mammulanu kApADucuNDune yuNDugAka!
     en: |-
@@ -2592,6 +2581,7 @@ items:
   - type: verse
     id: v166
     no: '166'
+    lang: te
     hk: |-
       navanItacora! nArIcora! nArI cIrAcora
       nArI prANacora nAga garvacora gopI mAnacora.
@@ -2606,24 +2596,24 @@ items:
   - type: verse
     id: v167
     no: '167'
+    title: svamAtA vandanam
     hk: |-
       oM mAtA .
-      me, mAdhavI.
-      mANikyavINApANI.
-      makarakuNDala dharI .
-      mahezvarIzcAdhika mamA rAdhyadevI mahIsama kSamAmayI, mamatAnu rAgajharI.
-      mama, kArAnu rAgamayI, mama janmArtha mUlakAriNI,
-      mA taramIzvarIm namostute .
+      me, mAdhavI, mANikyavINApANI, makarakuNDala dharI , mahezvarIzcAdhika mamArAdhya devI.
+      mahIsama kSamAmayI, mamatAnu rAgajharI.
+      mamakArAnurAgamayI, mama janmArtha mUlakAriNI,
+      mAtaram IzvarIm namostute ..
     en: O Mother who gave me birth! Visible God on earth, higher than Sri Maha Lakshmi, Sarasvati, Parvati and Aditi! The crest-jewel among the most sacred women, whom I worship! Stream of love and affection, more patient than the earth! Mother among mothers, who told me the meaning of this life! Endless crores of salutations.
     te: 'ఓ, నా జన్మనిచ్చిన తల్లీ! శ్రీమహాలక్ష్మీ, సరస్వతీ, పార్వతీ, అదితి కన్న ఉన్నతమైన భూలోక ప్రత్యక్షదైవమా, నేను పూజించే పరమ పవిత్ర వనితా శిరోమణీ, ధరణి కన్న ఓర్పుగల్గిన ప్రేమానురాగవాహినీ, నా యీ జన్మకు అర్థము తెలిపిన అమ్మలగన్న అమ్మా! అనంతకోటి నమస్కారాలు.'
   - type: verse
     id: v168
     no: '168'
     hk: |-
-      vidyAlayam prathame, dvitIyaJca granthAlayam, devAlayam tRtIyaJca vidyA vijJAna samupArjanaJca.
-      mukti sAdhanArtham, nizcayam daivanirNItam bhuvim.
-      mAtRparyaGkamArambhAt, samRddhi rapipAThazAlayoH.
-      vidyasamupArjanama sampUrNam bhavati, vinA, anu nitya granthazodhanam..
+      1) vidyAlayam prathame, dvitIyam ca granthAlayam, devAlayam tRtIyam ca vidyA vijJAna samupArjanam ca.
+      mukti sAdhanArtham, nizcayam daivanirNItam bhuvim..
+
+      2)mAtRparyaGkamArambhAt, samRddhirapi pAThazAlayoH.
+      vidyasamupArjanamasampUrNam bhavati, vinA, anu nitya granthazodhanam..
       tasmAt jJAna bhANDAra granthAlaya saMvardhanam vidhIyate..
     en: A person's learning, which begins on the mother's lap with "ooku, oonga", is not complete as knowledge, however much is learnt in schools, unless many related books are studied. Therefore libraries, famed as storehouses of knowledge, should be established widely, developed and well used with our wealth.
     te: 'తల్లిఒడిలో "ఊక్కూ-ఊంగా"ల తో మొదలైన మనిషి చదువు, పాఠశాలల్లో ఎంత నేర్చినప్పటికీ, ఎన్నో సంబంధిత గ్రంథాలు పరిశీలించకపోతే, విజ్ఞానం సమగ్రము కాదు. అందువలననే, జ్ఞానభాండారాలని ప్రసిద్ధి కెక్కిన, గ్రంథాలయాల్ని, విరివిగా స్థాపించాలి, అభివృద్ధి చేయాలి, మన ధనం సద్వినియోగం చేయాలి.'
@@ -2631,19 +2621,19 @@ items:
     id: v169
     no: '169'
     hk: |-
-      yogezvara zrIkRSNa prasAditam, zrIkRSNa prasAditam, sarvaroganivArakam.
-      naraloke, sampUrNA nanda jIvanArtham, nityam zrIkRSNa vizvarUpa saundarya nandanam
+      yogezvara zrIkRSNa prasAditam, zrIkRSNa prasAditam, sarvaroga nivArakam.
+      naraloke, sampUrNAnanda jIvanArtham, nityam yogAbhyAsam avazyam..
     en: To prevent all diseases and so that human beings on earth may live fully healthy and happy, the yoga practice taught by Sri Krishna must be done every day. This is the advice of many experienced elders.
     te: 'అన్ని రోగాలు రాకుండా నివారించి, భూలోకంలో మానవులు పూర్తి ఆరోగ్యంతో  ఆనందంగా జీవించడానికి, నిత్యం శ్రీకృష్ణులు ఉపదేశించిన యోగాభ్యాసం తప్పక చేయాలి. ఇది ఎందరో అనుభవజ్ఞులైన పెద్దల ఉపదేశము.'
   - type: verse
     id: v170
     no: '170'
+    title: zrIkRSNa vizvarUpa saundarya nandanam
     hk: |-
-      oM. namaste astubhagavan vizva varada rukmiNIzAya satyAnandA pradAyya oM namo nArAyaNAya,
-      oM namazzivAya, namo zrIrAmabhadrAya, namaH zivarAmakRSNAya, Om namo bhagavate vAsudevAya, ityaneka mantrarUpa pUjitAya, mamArogya rakSaka dhanvantari devAya oM, oM.
-      oM namo vizvarUpAya, sadAnamo, mamArAdhya rAdhAmAdhava, zrIkRSNAya, gAna, lAsya, rAgalIlA vinoda
-      mukundAya, mama yIpsi tassarvadA, sAyujyadA, yazodAnanda govinda gopAlAya, vaTapatrazayana, jaganmohana, Ananda bAlAya, tatsarva sarveza, zrIman zrIkRSNa prabhave, namo namaH..
-      zrIkRSNam vande jagadgurum, sarvadammesAyujyadam..
+      oM. namaste astubhagavan vizva varada rukmiNIzAya satyAnandapradAya oM namo nArAyaNAya,
+      oM namazzivAya, namo zrIrAmabhadrAya, namaH zivarAmakRSNAya, oM namo bhagavate vAsudevAya, ityaneka mantrarUpa pUjitAya, mamArogya rakSaka dhanvantari devAya oM, oM.
+      oM namo vizvarUpAya, sadAnamo, mamArAdhya rAdhAmAdhava zrIkRSNAya gAna, lAsya, rAgalIlA vinoda mukundAya, mama yIpsitassarvada, sAyujyada, yazodAnandada govinda gopAlAya, vaTapatrazayana, jaganmohana, Ananda bAlAya, tatsarva sarveza, zrIman zrIkRSNa prabhave, namo namaH..
+      zrIkRSNam vande jagadgurum, sarvadam mesAyujyadam..
       he zrIkRSNabhagavAn.
       dehi, me, vAJchitassarvam, ante zAzvatahRdayAnandada, tavazrIcaraNa vilInam..
     en: |-
@@ -2654,19 +2644,18 @@ items:
     id: v171
     no: '171'
     hk: |-
-      oM.. jagadrakSakam jagadIzvaram jagajjanakam jagannAdham.
+      oM.. jagadrakSakam jagadIzvaram jagajjanakam jagannAtham.
       jagatprabhum,
       jagadvaradam jagatsarvadam jagannATaka sUtra dhAriNam.
       jaganmohinIrUpadharam jaganmohanAkAram jagatsundarIzam .
-      jagadAnandakArakam
-      zrIkRSNam namAmi jagat jIvakoTi kaivalyadam
+      jagadAnandakArakam zrIkRSNam namAmi jagajjIvakoTi kaivalyadam..
     en: 'Salutations to Sri Krishna, who gives joy and liberation: the protector of all worlds, the giver of wealth, the father, the lord, the ruler, who gives boons and arranges everything, the hero of the deceitful play, who during the churning of the ocean of milk took the form of the most beautiful woman of all the worlds, made all the demons drunk with infatuation and bewitched them all; the husband of Lakshmi, the beauty of all the worlds.'
     te: 'అన్ని లోకాలకు రక్షకుడు, ఐశ్వర్యాలిచ్చేవాడు, తండ్రి, అధిపతి, పాలకుడు, వరములిచ్చి అన్నీ అమర్చే, కపటనాటకనాయకుడు, పాలసముద్రమధన సమయంలో అతిలోకసుందరి రూపుదాల్చి రాక్షసులందరికీ మదమత్తెక్కించి, అందర్నీ పరవశింపచేసిన, సర్వలోక సుందరుడైన లక్ష్మీపతి, ఆనందకారకుడై, మోక్షమిచ్చే శ్రీకృష్ణునికి నమోవాకాలు.'
   - type: verse
     id: v172
     no: '172'
     hk: |-
-      oM. nayA ce, suralokapAlanam, navApsarasAsukha lAlasam.
+      oM. nayAce, suralokapAlanam, navApsarasAsukha lAlasam.
       navitta, ramya, harmyeSu
       cittam, na, me, kiJcidanya masti .
       iyam sustanI muktimAninIcahastAt, sumAgIm, zubhAGgIm, zrIkRSNacaraNa sthira cAriNIm dadAtu .
@@ -2676,14 +2665,14 @@ items:
     id: v173
     no: '173'
     hk: |-
-      zravaNAnakSatrodbhavA, dugdhassarvadagA, dagaddhaga dhagaddhagA yadedIpyamAna divyarUpa bAlA.
+      zravaNAnakSatrodbhavA, dugdhassarvadagdhA, dhagaddhagaddhagaddhagA dedIpyamAna divyarUpa bAlA.
       vizva nirdezitA.
       vizAlanetrA vizvamAtA! he viSNu
       sahodarI, mUlAtArA rAjitA.
       jaganmUlAdhArA.
       zAradA zyAmalA zaila jANAm zubhAMzA, zrIdurgA.
       namostudevI.
-      namo nama, mama yIpsita ssarvadAyinI, varade, sarvamaGgaLA.
+      namo namaH, mama yIpsitassarvadAyinI, varade, sarvamaGgaLA.
       siddhirbhavatu, me, sarve sarvadA!
     en: 'Salutations to Mother Sri Durga, who fulfils all my wishes and brings auspiciousness: born on the Shravana nakshatra, who burns away all troubles, the brilliant form of divine radiance, who took the form of a little child and rules all worlds, Mother of the world with wide eyes! Yogamaya, the dear younger sister of Vishnu! The gentle one who shines with the Moola nakshatra, the support and root of all worlds, who has the parts of the three goddesses.'
     te: 'శ్రవణా నక్షత్రమునాడు అవతరించి, అన్ని వెతలను దహించి వేసే, తళతళా మెరిసిపోయే దివ్యతేజో రూపిణి, చిన్న పాపలా ఆకారం దాల్చి, అన్ని లోకాలను శాసించే, విశాలమైన కన్నులుగల లోకమాతా, విష్ణుమూర్తి అనుంగు చెల్లెలైన యోగమాయా, మూలా నక్షత్రంతో ప్రకాశించే, అన్ని లోకాలకు, మూలాలకు, ఆధార భూతమైన, మువ్వరమ్మల అంశలతో కూడుకున్న కోమలీ, శ్రీదుర్గామాత! నా కోరికలన్నీ తీర్చే, శుభములు కల్గించే తల్లికి నమోవాకాలు.'
@@ -2691,8 +2680,8 @@ items:
     id: v174
     no: '174'
     hk: |-
-      akhila lokAzcaryakara, sarvajanAkarSaka, susmita vadanA ravinda madana gopAlam .
-      AdinArAyaNam, ArtatrANaparAyaNam, anurAgamaya mAtmArAma, mAnandadhAmam vAsudevam,
+      akhila lokAzcaryakara, sarvajanAkarSaka, susmita vadanAravinda madana gopAlam .
+      AdinArAyaNam, ArtatrANaparAyaNam, anurAgamayam AtmArAmam, AnandadhAmam vAsudevam,
       vizvarUpam, rAdhA sahaDolAlAsya lIlA vinodinam, bhaktavazyam zrIkRSNam! tam vande, sarvasarvezvaram, bhaktijJAna, dhyAna vidyAmaya!
       mokSasAdhanagItA pracAram, abhaya dam, memukti dam..
     en: I bow to Madana Gopala, whose lotus-like face smiles, who attracts everyone and at whom all worlds marvel; the Adi Deva whose abode is water, the embodiment of love who helps those who cry out in pain, the form of joy, the son of Vasudeva, who holds the universe within him, the player of delightful games who swings on a swing together with Radha, who is won over by devotees. Prostrations to Sri Krishna Parabrahman himself, God of gods, who gave the Bhagavad Gita, the guide to liberation that teaches devotion, knowledge and meditation, removes fears and grants union with him.
@@ -2704,15 +2693,15 @@ items:
       zazAGkA, gomAtA madhyasthasthita meghazyAma sundaram, kapilavatsalAlana karakamala kamanIyam .
       mugdhamadhura smita mukhAravindam, madanagopAlam, bRndAvihAra, lIlA mAnuSavigraham.
       vande, yazodAnandagovindam, devakI vasudeva sutam, deva devezvaram, murArim, mAdhavam, nandabAlam, bhajAmi, AnandarAmam, mameza
-      zrIkRSNam, zrIkRSNa dAsyAnandavarapradAram, ante zrIkRSNa padakaivalya dam..
+      zrIkRSNam, zrIkRSNa dAsyAnanda varapradAram, ante zrIkRSNa padakaivalya dam..
     en: "I worship with bhajans Lord Sri Krishna, my master, Gopala, the abode of joy: the one standing between the moon's disc in the sky and the cow Lakshmi nearby, handsome in the colour of a blue cloud, his face lit with a smile as he caresses a calf with his tender hand, Madana Gopala who roams freely in Brindavan, the mischievous actor, the son of Yashoda, who delights the cows, the son of Devaki and Vasudeva, the God of all gods, the enemy of Mura, the beloved of Shri. He gives the unprecedented boon of service to Sri Krishna and at the end of this life unites me with himself. Salutations again and again."
     te: 'ఆకాశములో నున్న చంద్రబింబము, సమీపములోని గోమాలక్ష్మీ మధ్య నిలచిన నీలిమబ్బురంగుల అందగాడు, తన సుకుమారమైన చేతితో లేగదూడను లాలిస్తూన్న చిరునగవువెలిగే వదనం, మదనగోపాలుడై బృందావనంలో స్వేచ్ఛా విహారంచేసే అల్లరినటకుడు, యశోదకొడుకు, ఆవులను ఆనంద పరచే, దేవకీవసుదేవ కుమారుడు, దేవుళ్ళందరికీ దేముడు, మురా విరోధి, శ్రియః కాంతుడు, గోపాలుని, ఆనందనిలయుని నా స్వామి శ్రీకృష్ణదేవేరులను భజనలతో కొలుస్తున్నాను. వారు శ్రీకృష్ణసేవ అనే అపూర్వవరమొసగి, యీ జన్మాంతంలో తనలో ఐక్యం చేసుకుంటున్నారు. తిరిగి తిరిగి నమస్కారాలు.'
   - type: verse
     id: v176
     no: '176'
     hk: |-
-      vande dhenur dugdhapriyam, navanItahastam, dugdha ssarvaharam, sarvesarvadA Azritavatsalam, deva devezam, zrIdharam.
-      vande, paya sA udhasvatI, gosam vAhana madhye, kSIra dhArApAna, lIlA vinodinam, jagadAdhAram, manoharam vande, bhujaGga bhogA gra, padavinyAsa, vilAsa, bAlagopAlam, tam, kALim dinIpunIta karam, zrIkaram vande, me, zrIkRSNa ucchiSTa, kSIra, navanIta, phalagrahaNabhAgyAdi, mahotRSTa, zrIkRSNa nityasevAvara pradAram, ca, AsmajjanmAnte, zrIkRSNa parama padavilIna varadam..
+      vande dhenur dugdhapriyam, navanItahastam, duHkhassarvaharam, sarvesarvadA Azritavatsalam, deva devezam, zrIdharam.
+      vande, payasA udhasvatI, gosaMvAhana madhye, kSIra dhArApAna, lIlA vinodinam, jagadAdhAram, manoharam vande, bhujaGga bhogAgra, padavinyAsa, vilAsa, bAlagopAlam, tam, kALindinI punIta karam, zrIkaram vande, me, zrIkRSNa ucchiSTa, kSIra, navanIta, phalagrahaNabhAgyAdi, mahotkRSTa, zrIkRSNa nityasevAvara pradAram, ca, AsmajjanmAnte, zrIkRSNa parama padavilIna varadam..
     en: "I offer full-length prostrations to Karuna Krishna, who at the end of this life merges me permanently into his sandals, so that I may also do constant service and servitude to Sri Krishna: the Lord who lovingly takes cow's milk; with a ball of butter in his hand, the God of gods who destroys everyone's every suffering, the husband of Lakshmi; who, while milking cows, with a mischievous prank drinks the stream of milk from the udder halfway and lets the rest fall on the ground, delighting in it; the support of the universe; Lakshmiharshita, who wipes away the mind's troubles and gladdens the mind; the cowherd boy who danced on the hood of the serpent Kaliya and made the Kalindi free of impurity and useful to the people; Srikara, who, with great kindness, graciously gave me, who have no qualification at all, the very highest gift, the prasadam of milk and butter that Sri Krishna had already tasted."
     te: 'ఆవుపాలు ఆప్యాయంగా స్వీకరించే స్వామి, చేత వెన్నముద్దతో, అందరి అన్నివ్యధలనూ నశింపజేసే దేవాదిదైవము, లక్ష్మీపతి, ఆవుపాలు పితుకుతూ మధ్యలో కొంటె కోణంగి తనముగా, పొదుగు నుంచి పడేపాలధారను సగం సగం త్రాగుతూ, మిగతావి నేలమీద పడేటట్లు చేస్తూ ఆనందిస్తూండే, జగత్తుకు ఆధారభూతుడు, మనస్సులోని వ్యధలను తుడిచేసి, మనసును హర్షింపచేసే లక్ష్మీ హర్షితుడు, కాళీయ సర్పముపడగపై నాట్యవిలాసము చేసి, కాళిందిని కల్మషరహితంగా, ప్రజోపకరంగా మార్చిన గోపాలబాలుడు, శ్రీకరుడు, ఎట్టి అర్హతాలేని నాకు అమిత దయతో శ్రీకృష్ణులు ఎంగిలి చేసిన పాలు, వెన్న ప్రసాదాలు స్వీకరించే అత్యంత ఉన్నతమైనవి అనుగ్రహించిన, శ్రీకృష్ణుని నిత్య దాస్యము, సేవలు చేసుకునేట్లుగా కూడా యీ జన్మాంతంలో తన పాదకులతో శాశ్వతంగా కలిపేసుకునే కరుణాకృష్ణులకు సాష్టాంగ దండప్రణామాలు అర్పిస్తున్నాను.'
   - type: verse
@@ -2721,7 +2710,7 @@ items:
     hk: |-
       vande vizvamohana bAlam, vizvAdhAram vanamAlim, vana vihAra vAsudevam.
       gopAlam sAmUhika vanabhojana madhye, uttiSTham, dadhyAnna kabaLahastam, padmapadayugaLazobhitam! kapaTa gopagogaNa anveSaNa
-      nATaka lIlA vinodinam, cirahAsavadanam, sadAvande, vidhAta garvahArakam, gopa, goga NarakSakam, zrIkRSNam, mamArAdhya rAdhA mAdhavam, me,
+      nATaka lIlA vinodinam, cirahAsavadanam, sadAvande, vidhAta garvahArakam, gopa, gogaNarakSakam, zrIkRSNam, mamArAdhya rAdhA mAdhavam, me,
       zrIkRSNa Ananda, dhAma nitya nivAsa varadam ..
     en: "Respectful salutations to Lord Sri Radha-Krishna, our beloved God, Srinatha, and to Lord Sri Krishna who grants us the boon of liberation in Sri Krishna: the wondrous boy who enchants the whole universe, the support of everything, the son of Vasu who protects the forest and roams in it; Mukunda with a small, smiling face, who, while tending cows in the forest, got up from the middle of his midday meal with a ball of curd rice in his hand, with feet like lotuses, pretending innocence, and made it seem as if he were searching for the cows and cowherds that Brahma's maya had hidden; who humbled the Creator's pride and protected the cows and cowherds."
     te: 'సకల విశ్వమును సమ్మోహనపరచే అద్భుత బాలుడు, సర్వమునకు ఆధారము, వనమును బ్రోచి, విహరించే వసుసుతుడు, వనమున గోవులను కాస్తూ, మధ్యాహ్న భోజన మధ్యలో నుంచి, చేతితో పెరుగన్నం ముద్దతో సహా లేచిన పద్మము వంటి పాదములతో అమాయకునిలా నటిస్తూ, బ్రహ్మమాయం చేసిన గోవులను, గోపాలురను వెదకుతూన్నట్లు నమ్మించే చిరునవ్వుల చిన్నారి మోముల ముకుందునికి, విధాత గర్వమును అణచి, గోవులను, గోపాలరను రక్షించిన మా ఆరాధ్య దైవము రాధాకృష్ణ స్వామికి, శ్రీనాధునికి, మాకు శ్రీకృష్ణ కైవల్యము వరమిచ్చే శ్రీకృష్ణ ప్రభువులకు పాదాభివందనాలు.'
@@ -2730,8 +2719,8 @@ items:
     no: '178'
     hk: |-
       oM.. kSIrajAnujam, candram, sudhAMzum,
-      zaratkAle zRGgArAdhikAsaktikArakam, zrIkRSNa bRndArAsalIlA darzana dhanyadevaram .
-      kSIra sandrazayana zrIkRSNazyAla kala, vande zivaziro
+      zaratkAle zRGgArAdikAsaktikArakam, zrIkRSNa bRndArAsalIlA darzana dhanyadevaram .
+      kSIra sandrazayana zrIkRSNazyAlakam, vande zivaziro
       bhUSaNam zazim zubhakaram zazAGkam..
     en: Salutations to the Moon, the brother of Lakshmi Devi who was born from the ocean of milk, who has nectar-bearing rays, who in autumn increases the interest of humankind in the erotic rasa; the fortunate one who saw Sri Krishna's divine Rasa Lila in Brindavan, the younger brother-in-law of Sri Krishna who reclines on the ocean of milk, who shines like an ornament on Shiva's head, who looks on the world coolly as lord of the house, Shashanka.
     te: 'పాల సముద్రమునుంచి జనించిన లక్ష్మీదేవి తమ్ముడు, చంద్రుడు, అమృత కిరణములు కలవాడు, శరదృతువులో మానవాళిలో శృంగార రసం మీద ఆసక్తిని పెంచేవాడు. శ్రీకృష్ణదివ్య బృందారాసలీలలను చూసిన అదృష్టశాలి, పాలసముద్రముపై పవళించే శ్రీకృష్ణుని చినబావమరిది, శివుని తలపై నగవలె వెలిగే, గృహాధిపతియై లోకమును చల్లగా చూసే శశాంకునికి నమస్కారం.'
