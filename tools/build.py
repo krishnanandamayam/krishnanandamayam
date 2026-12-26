@@ -74,6 +74,16 @@ def title_id(verse) -> str:
     return f"{verse['id']}.title"
 
 
+def box_hk(entry) -> list[tuple[str, str]]:
+    """(id, hk) for the Indic words of a verse's boxed header: the note, then the terms."""
+    box = entry.get("box") or {}
+    out = []
+    if box.get("note"):
+        out.append((f"{entry['id']}.box.note", box["note"]["hk"]))
+    out += [(f"{entry['id']}.box.{n}", term["hk"]) for n, term in enumerate(box.get("terms") or [])]
+    return out
+
+
 def hk_entries(doc) -> list[tuple[str, str]]:
     """(id, hk) for everything that follows the script switch."""
     out = [("title", doc["title"]["hk"])]
@@ -85,6 +95,7 @@ def hk_entries(doc) -> list[tuple[str, str]]:
             out.append((e["id"], e["hk"]))
         if e.get("title"):
             out.append((title_id(e), e["title"]))
+        out += box_hk(e)
         out += inline.entry_fragments(e)
     return out
 
@@ -128,6 +139,29 @@ def verse_range(verses) -> str:
     return nos[0] if len(nos) == 1 else f"{nos[0]}–{nos[-1]}"
 
 
+def box_html(v, head: str, e) -> str:
+    """A verse's boxed header: its title, an English line and a note inside the border, then a
+    row of terms below it, each with its English underneath."""
+    box = v["box"]
+    ids = iter(i for i, _ in box_hk(v))
+
+    def indic(tag: str) -> str:
+        i = next(ids)
+        return f'<{tag} class="indic" data-e="{i}" data-inline>{esc(" ".join(e[i]))}</{tag}>'
+
+    inside = head
+    if box.get("en"):
+        inside += f'<p class="box-en">{esc(box["en"])}</p>'
+    if box.get("note"):
+        en = box["note"].get("en")
+        inside += f'<p class="box-note">{indic("span")}{f" ({esc(en)})" if en else ""}</p>'
+    terms = "".join(
+        f'<li>{indic("span")}<span class="term-en">{esc(t.get("en") or "")}</span></li>'
+        for t in box.get("terms") or []
+    )
+    return f'<div class="boxed">{inside}</div>' + (f'<ul class="terms">{terms}</ul>' if terms else "")
+
+
 def verse_html(v, e) -> str:
     no = esc(v.get("no") or "")
     meanings = ""
@@ -142,6 +176,8 @@ def verse_html(v, e) -> str:
     if v.get("title"):
         tid = title_id(v)
         head = f'<h3 class="vtitle indic" data-e="{tid}" data-inline>{esc(" ".join(e[tid]))}</h3>'
+    if v.get("box"):
+        head = box_html(v, head, e)
     lines = ""
     if v.get("hk"):  # a verse can be a header and nothing else
         lines = f'<div class="lines indic" data-e="{v["id"]}">{lines_html(e[v["id"]])}</div>'

@@ -4,12 +4,13 @@ import re
 
 import pytest
 
-from tools import store
+from tools import build, store
 from tools.hk import to_saraLa, to_zuddha
 
 DOC = store.load()
 HK = [(e["id"], str(e["hk"])) for e in store.entries(DOC) if e.get("hk")]
 HK += [(e["id"] + ".title", str(e["title"])) for e in store.entries(DOC) if e.get("title")]
+HK += [(i, str(h)) for e in store.entries(DOC) for i, h in build.box_hk(e)]
 IDS = [i for i, _ in HK]
 
 
