@@ -105,3 +105,8 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
 .data-error { display: flex; gap: .8rem; align-items: baseline; flex-wrap: wrap; margin: 0 0 .8rem; padding: .7rem 1rem;
               border: 1px solid var(--bad); border-left-width: .35rem; border-radius: .4rem; background: var(--mark); }
 .data-error span { flex: 1; min-width: 16rem; }
+
+.mode-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.2rem; margin-top: 1.2rem; padding-top: .9rem; border-top: 1px solid var(--rule); }
+.mode-row label { font-size: .88rem; }
+.mode-row .muted { font-size: .78rem; }
+#te-hk-wrap .hk-box textarea { min-height: 7rem; }

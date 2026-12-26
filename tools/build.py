@@ -84,6 +84,22 @@ def box_hk(entry) -> list[tuple[str, str]]:
     return out
 
 
+def tel_id(verse) -> str:
+    """The id of a dual verse's Telugu version (hk_te)."""
+    return f"{verse['id']}.tel"
+
+
+def telugu_ids(doc) -> set[str]:
+    """Ids of Telugu text: always shown in saraLa form, whatever the reader's switch says."""
+    out = set()
+    for e in store.entries(doc):
+        if store.is_telugu(e) and e.get("hk"):
+            out.add(e["id"])
+        if store.is_dual(e):
+            out.add(tel_id(e))
+    return out
+
+
 def hk_entries(doc) -> list[tuple[str, str]]:
     """(id, hk) for everything that follows the script switch."""
     out = [("title", doc["title"]["hk"])]
@@ -93,6 +109,8 @@ def hk_entries(doc) -> list[tuple[str, str]]:
     for e in store.entries(doc):
         if e.get("hk"):
             out.append((e["id"], e["hk"]))
+        if store.is_dual(e):
+            out.append((tel_id(e), e["hk_te"]))
         if e.get("title"):
             out.append((title_id(e), e["title"]))
         out += box_hk(e)
@@ -100,21 +118,31 @@ def hk_entries(doc) -> list[tuple[str, str]]:
     return out
 
 
+def render_script(pairs: list[tuple[str, str]], te_ids: set[str], sc: dict) -> dict[str, dict]:
+    """{mode: {"ui": [...], "e": {id: lines}}} for one script. Telugu text is rendered once, in
+    saraLa, and put in both modes. A dual verse's Telugu version only goes into the Telugu script."""
+    pairs = [(i, t) for i, t in pairs if sc["id"] == "telugu" or not i.endswith(".tel")]
+    te = [(i, t) for i, t in pairs if i in te_ids]
+    rest = [(i, t) for i, t in pairs if i not in te_ids]
+    te_done = dict(zip([i for i, _ in te], render.render_many([t for _, t in te], sc["id"], "saraLa")))
+    out = {}
+    for mode in render.MODES:
+        rendered = render.render_many([t for _, t in rest] + ["saraLa", "zuddha"], sc["id"], mode)
+        out[mode] = {
+            "ui": {"saraLa": rendered[-2][0], "zuddha": rendered[-1][0]},
+            "e": {**dict(zip([i for i, _ in rest], rendered[:-2])), **te_done},
+        }
+    return out
+
+
 def build_data(doc) -> dict[tuple[str, str], dict]:
     (SITE / "data").mkdir(parents=True, exist_ok=True)
     pairs = hk_entries(doc)
-    ids = [i for i, _ in pairs]
-    texts = [t for _, t in pairs] + ["saraLa", "zuddha"]
+    te_ids = telugu_ids(doc)
     built = {}
     for sc in render.config()["script"]:
-        for mode in render.MODES:
-            rendered = render.render_many(texts, sc["id"], mode)
-            data = {
-                "script": sc["id"],
-                "mode": mode,
-                "ui": {"saraLa": rendered[-2][0], "zuddha": rendered[-1][0]},
-                "e": dict(zip(ids, rendered[:-2])),
-            }
+        for mode, part in render_script(pairs, te_ids, sc).items():
+            data = {"script": sc["id"], "mode": mode, **part}
             path = SITE / "data" / f"{sc['id']}-{mode}.json"
             path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             built[(sc["id"], mode)] = data
@@ -162,6 +190,9 @@ def box_html(v, head: str, e) -> str:
     return f'<div class="boxed">{inside}</div>' + (f'<ul class="terms">{terms}</ul>' if terms else "")
 
 
+TELUGU_TAG = '<span class="lang-tag" lang="te">తెలుగు</span>'
+
+
 def verse_html(v, e) -> str:
     no = esc(v.get("no") or "")
     meanings = ""
@@ -178,11 +209,34 @@ def verse_html(v, e) -> str:
         head = f'<h3 class="vtitle indic" data-e="{tid}" data-inline>{esc(" ".join(e[tid]))}</h3>'
     if v.get("box"):
         head = box_html(v, head, e)
+
+    # the old ids of verses merged into this one: links to them still land here
+    anchors = "".join(f'<span id="{esc(m["id"])}"></span>' for m in store.merged_of(v))
+    classes = "verse"
     lines = ""
-    if v.get("hk"):  # a verse can be a header and nothing else
+    if store.is_dual(v):
+        classes += " dual-verse"
+        sa = ""
+        if v.get("hk"):
+            sa = (
+                '<div class="col col-sa"><span class="col-tag" lang="te">సంస్కృతం</span>'
+                f'<div class="lines indic" data-e="{v["id"]}">{lines_html(e[v["id"]])}</div></div>'
+            )
+        old_no = " · ".join(esc(m["no"]) for m in store.merged_of(v) if m["no"])
+        te_no = f'<span class="col-no">{old_no}</span>' if old_no else ""
+        tid = tel_id(v)
+        lines = (
+            f'<div class="dual{"" if sa else " no-sa"}">{sa}'
+            f'<div class="col col-te" lang="te"><span class="col-tag" lang="te">తెలుగు</span>{te_no}'
+            f'<div class="lines indic" data-e="{tid}">{lines_html(e[tid])}</div></div></div>'
+        )
+    elif v.get("hk"):  # a verse can be a header and nothing else
+        if store.is_telugu(v):
+            classes += " te-verse"
+            head = TELUGU_TAG + head
         lines = f'<div class="lines indic" data-e="{v["id"]}">{lines_html(e[v["id"]])}</div>'
     return (
-        f'<article class="verse" id="{v["id"]}">{num}{head}{lines}'
+        f'<article class="{classes}" id="{v["id"]}">{anchors}{num}{head}{lines}'
         f'<div class="meanings">{meanings}</div></article>'
     )
 

@@ -3,7 +3,10 @@
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const FIELDS = ['title', 'hk', 'en', 'te', 'text'];
+  const FIELDS = ['title', 'hk', 'hk_te', 'en', 'te', 'text', 'telugu', 'dual'];
+  const CHECKS = ['telugu', 'dual'];   // check boxes; their value is '1' or ''
+  const getVal = (k) => (CHECKS.includes(k) ? ($('#' + k).checked ? '1' : '') : $('#' + k).value.replace(/\r\n/g, '\n').replace(/^\n+|\n+$/g, ''));
+  const setVal = (k, v) => { if (CHECKS.includes(k)) $('#' + k).checked = !!v; else $('#' + k).value = v ?? ''; };
   const NON_HK = /[BCFKPQVWXYZfqwx]/g;
   const TE_PREFACE = 'ముందుమాట (Telugu preface)';
 
@@ -54,7 +57,9 @@
     if ($('#f-issues').checked && !e.issues) return false;
     if ($('#f-dirty').checked && !e.uncommitted) return false;
     if (!q) return true;
-    return e.no === q || e.id === q || e.label.toLowerCase().includes(q.toLowerCase()) || (/^\d/.test(q) && e.no.startsWith(q));
+    const nos = [e.no, ...(e.was || []), ...(e.merged || []).map((m) => m.no)];
+    const ids = [e.id, ...(e.merged || []).map((m) => m.id)];
+    return nos.includes(q) || ids.includes(q) || e.label.toLowerCase().includes(q.toLowerCase()) || (/^\d/.test(q) && nos.some((n) => n.startsWith(q)));
   }
 
   function drawList() {
@@ -75,7 +80,7 @@
         a.href = '#' + e.id;
         a.dataset.id = e.id;
         if (current && current.id === e.id) a.setAttribute('aria-current', 'true');
-        const n = Object.assign(document.createElement('span'), { className: 'n', textContent: e.no || (e.type === 'section' ? '§' : e.type === 'verse' ? '·' : '¶') });
+        const n = Object.assign(document.createElement('span'), { className: 'n', textContent: [e.no, ...(e.merged || []).map((m) => m.no)].filter(Boolean).join(' + ') || (e.type === 'section' ? '§' : e.type === 'verse' ? '·' : '¶') });
         const t = Object.assign(document.createElement('span'), { className: 't', textContent: e.label || '(empty)' });
         const f = Object.assign(document.createElement('span'), { className: 'f' });
         if (e.issues) f.append(Object.assign(document.createElement('i'), { className: 'dot issue', title: `${e.issues} finding(s)` }));
@@ -124,7 +129,7 @@
   }
 
   // ---- entry --------------------------------------------------------------------------------
-  const values = () => Object.fromEntries(FIELDS.filter((k) => k in current.fields).map((k) => [k, $('#' + k).value.replace(/\r\n/g, '\n').replace(/^\n+|\n+$/g, '')]));
+  const values = () => Object.fromEntries(FIELDS.filter((k) => k in current.fields).map((k) => [k, getVal(k)]));
   const isDirty = () => !!current && FIELDS.some((k) => k in current.fields && values()[k] !== current.fields[k]);
   // Unsaved edits to entries you have moved away from. Save (button or Ctrl+S) writes them all.
   const drafts = new Map(); // id -> values
@@ -156,8 +161,10 @@
     current = entry;
     sync = null;
     const f = entry.fields;
-    for (const k of FIELDS) $('#' + k).value = f[k] ?? '';
+    for (const k of FIELDS) setVal(k, f[k]);
     $('#hk-wrap').hidden = !('hk' in f);
+    $('#mode-wrap').hidden = !('dual' in f);
+    drawModes();
     $('#title-wrap').hidden = !('title' in f);
     $('#text-wrap').hidden = !('text' in f);
     $('#en-wrap').hidden = !('en' in f);
@@ -172,20 +179,22 @@
     drawMarks();
     drawBadge();
     lastPreview = null;
-    if ('hk' in f) preview(); else { $('#preview').replaceChildren(); drawSource(); }
+    if ('hk' in f) { preview(); previewTe(); } else { $('#preview').replaceChildren(); drawSource(); }
     previewAllProse();
   }
 
   async function open(id) {
-    if (current && current.id === id) return;
+    if (current && (current.id === id || current.merged.some((m) => m.id === id))) return;
     // keep unsaved edits as a draft instead of asking: they are saved together later
     if (current) { if (isDirty()) drafts.set(current.id, values()); else drafts.delete(current.id); }
     try {
       fill(await api('/api/entry/' + encodeURIComponent(id)));
+      if (current.id !== id) { history.replaceState(null, '', '#' + current.id); id = current.id; }
       const d = drafts.get(id);
       if (d) {
-        for (const k of FIELDS) if (k in current.fields && k in d) $('#' + k).value = d[k];
+        for (const k of FIELDS) if (k in current.fields && k in d) setVal(k, d[k]);
         drafts.delete(id);
+        drawModes();
         drawMarks();
         drawBadge();
         schedulePreview();
@@ -264,7 +273,7 @@
     const mine = ++seq;
     try {
       const hk = $('#hk').value;
-      const data = await api('/api/preview', { id: current.id, hk, title: $('#title').value, script: pv.script, mode: pv.mode });
+      const data = await api('/api/preview', { id: current.id, hk, title: $('#title').value, script: pv.script, mode: pv.mode, telugu: $('#telugu').checked });
       if (mine !== seq) return;
       data.hk = hk;
       lastPreview = data;
@@ -293,6 +302,62 @@
       syncSelection();
     } catch (err) { console.error(err); }
   }
+
+  // ---- Telugu verse / dual verse -------------------------------------------------------------
+  function drawModes() {
+    $('#te-hk-wrap').hidden = !$('#dual').checked;
+    $('#pv-note').hidden = !$('#telugu').checked;
+    const can = !!current && current.nextIsVerse && !$('#hk_te').value.trim();
+    $('#merge').disabled = !can;
+    $('#merge').title = can
+      ? 'The next verse’s text becomes this verse’s Telugu version; the next verse is removed, but its number and link keep working'
+      : 'Needs a verse right after this one, and no Telugu version yet';
+  }
+  let seqTe = 0;
+  async function previewTe() {
+    const mine = ++seqTe;
+    if (!current || !('hk_te' in current.fields)) return;
+    const hk = $('#hk_te').value;
+    try {
+      const data = await api('/api/preview', { id: current.id, hk, title: '', script: pv.script, mode: pv.mode, telugu: true });
+      if (mine !== seqTe) return;
+      lastPreviewTe = data;
+      const box = $('#preview-te');
+      box.replaceChildren(...data.lines.map((t) => Object.assign(document.createElement('span'), { textContent: t })));
+      const font = scriptFonts.get(pv.script);
+      if (font) box.style.fontFamily = `"${font}", "Noto Serif", serif`;
+      $('#zuddha-hint-te').hidden = data.zuddha === hk;
+      $('#issues-te').replaceChildren(...data.issues.filter((i) => !i.startsWith('not in zuddha')).map((i) => Object.assign(document.createElement('li'), { textContent: i })));
+    } catch (err) { console.error(err); }
+  }
+  let lastPreviewTe = null;
+  $('#hk_te').addEventListener('input', () => { drawBadge(); drawModes(); previewTe(); });
+  for (const k of CHECKS) $('#' + k).addEventListener('change', () => { drawBadge(); drawModes(); preview(); previewTe(); });
+  $('#normalize-te').addEventListener('click', () => {
+    if (!lastPreviewTe) return;
+    $('#hk_te').value = lastPreviewTe.zuddha;
+    $('#hk_te').dispatchEvent(new Event('input'));
+  });
+  $('#merge').addEventListener('click', async () => {
+    if (pending().size) { alert('Save your edits first (Save button), then merge.'); return; }
+    const i = entries.findIndex((e) => e.id === current.id);
+    const next = entries[i + 1];
+    if (!next || next.type !== 'verse') return;
+    const ok = confirm(
+      `Merge ${next.no || next.id} into ${current.no || current.id}?\n\n` +
+      `${next.no || next.id}’s HK text becomes the Telugu version of ${current.no || current.id}, shown beside it in Telugu script. ` +
+      `${next.no || next.id} then disappears as a separate verse, but its number and link keep working. ` +
+      `Its header and meanings are kept only where ${current.no || current.id} has none.\n\nThis is saved straight away; git can undo it.`);
+    if (!ok) return;
+    try {
+      const { merged } = await api('/api/merge', { id: current.id });
+      const keep = current.id;
+      current = null;
+      await refreshList();
+      await open(keep);
+      if (merged.dropped.length) alert(`Not copied, because ${merged.kept} already has its own: ${merged.dropped.join(', ')}.`);
+    } catch (err) { if (!err.shown) alert('Not merged: ' + err.message); }
+  });
 
   // ---- selection sync: the rendition and the HK box point at each other ----------------------
   // Double-click a word in the rendition and the HK it was made from is picked out in the box,
@@ -390,6 +455,7 @@
         document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=' + font.replace(/ /g, '+') + ':wght@400;600&display=swap' }));
       }
       preview();
+      previewTe();
       previewAllProse();
     });
   }
@@ -440,8 +506,10 @@
   });
   $('#revert').addEventListener('click', () => {
     if (!current.committed) return;
-    for (const k of FIELDS) if (k in current.fields) $('#' + k).value = current.committed[k] ?? '';
+    for (const k of FIELDS) if (k in current.fields) setVal(k, current.committed[k]);
+    drawModes();
     $('#hk').dispatchEvent(new Event('input'));
+    previewTe();
     drawBadge();
   });
 
