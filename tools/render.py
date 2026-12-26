@@ -93,7 +93,8 @@ def render_many(hk_texts: list[str], script_id: str, mode: str) -> list[list[str
                 if kind == "text":
                     s += done[idx]
                 else:
-                    s = s.rstrip() + " " + (danda if kind == "danda" else ddanda) + " "
+                    # no space before the mark: a line can then never break in front of it
+                    s = s.rstrip() + (danda if kind == "danda" else ddanda) + " "
             rendered.append(s.strip())
         out.append(rendered)
     return out

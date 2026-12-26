@@ -46,8 +46,8 @@ def test_telugu_short_vowels():
 
 
 def test_dandas_indic_and_roman():
-    assert render.render("rAma . kRSNa ..", "telugu", "saraLa") == ["రామ ।", "కృష్ణ ॥"]
-    assert render.render("rAma . kRSNa ..", "roman", "saraLa") == ["rāma |", "kṛṣṇa ||"]
+    assert render.render("rAma . kRSNa ..", "telugu", "saraLa") == ["రామ।", "కృష్ణ॥"]
+    assert render.render("rAma . kRSNa ..", "roman", "saraLa") == ["rāma|", "kṛṣṇa||"]
 
 
 def test_gurmukhi_pranava_is_not_ik_onkar():
@@ -92,7 +92,9 @@ def test_spans_read_as_the_rendition(script, mode):
     verses = [e["hk"] for e in store.entries(store.load()) if e.get("type") == "verse" and e.get("hk")]
     for hk in verses:
         spans = render.render_spans(hk, script, mode)
-        assert [" ".join(t for t, _, _ in line) for line in spans] == [" ".join(line.split()) for line in render.render(hk, script, mode)]
+        # the rendition sets a danda against the word before it; the spans keep it a piece of its own
+        shown = [re.sub(r"\s+(?=[।॥|])", "", " ".join(t for t, _, _ in line)) for line in spans]
+        assert shown == [" ".join(line.split()) for line in render.render(hk, script, mode)]
 
 
 def test_braces_keep_the_anusvara_in_zuddha_and_are_not_shown():
