@@ -82,6 +82,10 @@ h1 { font-size: clamp(2rem, 7vw, 3.1rem); font-weight: 600; color: var(--accent)
 .author { margin: 1.4rem 0 0; font-size: 1.15rem; }
 .author-en { margin: 0; color: var(--ink-2); }
 .ln { display: block; }
+/* One line height for every line, in every browser: the block's own strut (the Indic font)
+   sets it, and the text sits in a zero-height inline box so a glyph that falls back to another
+   font (a quote, a dash, a digit) cannot make its line taller. */
+.indic .ln > .t { line-height: 0; }
 /* inline $hk$ inside prose */
 .il { line-height: inherit; font-size: 1.04em; color: var(--accent); white-space: normal; }
 
@@ -122,6 +126,13 @@ h1 { font-size: clamp(2rem, 7vw, 3.1rem); font-weight: 600; color: var(--accent)
 }
 .no:hover { color: var(--accent); border-color: var(--accent); }
 .vtitle { margin: 0 0 .35rem; font-size: 1.08rem; font-weight: 600; color: var(--accent); line-height: 1.7; }
+.boxed { border: 1.5px solid var(--ink-2); padding: .5rem .75rem; margin-bottom: .75rem; text-align: center; }
+.boxed .vtitle { margin-bottom: .15rem; }
+.boxed p { margin: 0; }
+.box-en { font-size: .95rem; }
+.terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: .5rem 1rem; list-style: none; margin: 0 0 .9rem; padding: 0; }
+.terms span { display: block; }
+.term-en { font-size: .85rem; color: var(--ink-2); }
 .lines { font-size: 1.25rem; overflow-wrap: anywhere; }
 .lines .ln { padding-left: 1.2em; text-indent: -1.2em; }
 

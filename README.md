@@ -39,6 +39,19 @@ A verse can carry its own header in a `title:` field (HK), separate from the ver
 `hk:`. It is shown above the verse and listed in Contents under its section. In the editor it is
 the "Header (HK)" box; leave it empty for a verse without one.
 
+A verse can also carry a boxed header under `box:`. Its `title` sits inside the border with an
+English line and a note, and a row of terms follows the box. `hk` values follow the script
+switch; `en` values are shown as typed. The editor does not show or edit `box:`, so change it in
+`data/grantha.yaml`.
+
+```
+box:
+  en: AN ENGLISH LINE
+  note: {hk: nijam, en: TRUTH}
+  terms:
+    - {hk: nirbhayatvam, en: Fearlessness}
+```
+
 ## Dual and Telugu verses
 
 Some verses are in Telugu, and some exist in Sanskrit and in a Telugu version. Each is a switch

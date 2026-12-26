@@ -71,7 +71,10 @@
       el.replaceChildren(...lines.map((t) => {
         const span = document.createElement('span');
         span.className = 'ln';
-        span.textContent = t;
+        const text = document.createElement('span');
+        text.className = 't';
+        text.textContent = t;
+        span.append(text);
         return span;
       }));
     }
