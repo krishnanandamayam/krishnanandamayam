@@ -134,7 +134,8 @@ h1 { font-size: clamp(2rem, 7vw, 3.1rem); font-weight: 600; color: var(--accent)
 .terms span { display: block; }
 .term-en { font-size: .85rem; color: var(--ink-2); }
 .lines { font-size: 1.25rem; overflow-wrap: anywhere; }
-.lines .ln { padding-left: 1.2em; text-indent: -1.2em; }
+.lines .ln { padding-left: 1.2em; text-indent: -1.2em; line-height: 1.6; margin-bottom: .5em; }
+.lines .ln:last-child { margin-bottom: 0; }
 
 /* Telugu verses are marked; a dual verse has a Sanskrit and a Telugu column, side by side in Telugu script only */
 .lang-tag, .col-tag, .col-no {

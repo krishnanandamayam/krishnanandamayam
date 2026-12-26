@@ -47,6 +47,7 @@ h1 { font-size: 30pt; }
 .lines { font-size: 12.5pt; }
 .indic { line-height: 1.75; }
 .ln { break-inside: avoid; }
+.lines .ln { margin-bottom: 4pt; }
 .dual { break-inside: avoid; gap: 4pt 18pt; }
 .lang-tag, .col-tag, .col-no { font-size: 7.5pt; margin-bottom: 2pt; }
 .il { line-height: inherit; color: inherit; }
