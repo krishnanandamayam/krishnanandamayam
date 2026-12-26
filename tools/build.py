@@ -64,7 +64,7 @@ def prose_html(text: str, entry_id: str, field: str, e: dict) -> str:
 
 
 def lines_html(lines: list[str]) -> str:
-    return "".join(f'<span class="ln">{esc(ln)}</span>' for ln in lines)
+    return "".join(f'<span class="ln"><span class="t">{esc(ln)}</span></span>' for ln in lines)
 
 
 # --------------------------------------------------------------------------------------

@@ -82,6 +82,10 @@ h1 { font-size: clamp(2rem, 7vw, 3.1rem); font-weight: 600; color: var(--accent)
 .author { margin: 1.4rem 0 0; font-size: 1.15rem; }
 .author-en { margin: 0; color: var(--ink-2); }
 .ln { display: block; }
+/* One line height for every line, in every browser: the block's own strut (the Indic font)
+   sets it, and the text sits in a zero-height inline box so a glyph that falls back to another
+   font (a quote, a dash, a digit) cannot make its line taller. */
+.indic .ln > .t { line-height: 0; }
 /* inline $hk$ inside prose */
 .il { line-height: inherit; font-size: 1.04em; color: var(--accent); white-space: normal; }
 
