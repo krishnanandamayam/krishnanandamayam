@@ -135,13 +135,41 @@ def render_script(pairs: list[tuple[str, str]], te_ids: set[str], sc: dict) -> d
     return out
 
 
+SHORT_LINES = 40  # HK characters: lines this short are shown together when a danda ends the first
+_SINGLE_DANDA = re.compile(r"(?<![.|])[.|]\s*$")
+
+
+def join_short(hk: str, lines: list[str], limit: int = SHORT_LINES) -> list[str]:
+    """Show very short lines together: a line that ends in a single danda is followed on the same
+    line by the next one while the two together are at most ``limit`` HK characters. A line that
+    ends in a double danda, or an empty line, always ends the group. ``hk`` is the verse as
+    written; ``lines`` its rendition, one per display line."""
+    src = [s.strip() for s in HK.split_lines(hk)]
+    if len(src) != len(lines):
+        return lines
+    out: list[str] = []
+    prev = ""  # the HK of the group being built
+    for s, shown in zip(src, lines):
+        if out and s and prev and _SINGLE_DANDA.search(prev) and len(prev) + 1 + len(s) <= limit:
+            out[-1] += " " + shown
+            prev += " " + s
+        else:
+            out.append(shown)
+            prev = s
+    return out
+
+
 def build_data(doc) -> dict[tuple[str, str], dict]:
     (SITE / "data").mkdir(parents=True, exist_ok=True)
     pairs = hk_entries(doc)
+    verse_hk = {i: t for i, t in pairs if i in {e["id"] for e in store.entries(doc) if e["type"] == "verse"} or i.endswith(".tel")}
     te_ids = telugu_ids(doc)
     built = {}
     for sc in render.config()["script"]:
         for mode, part in render_script(pairs, te_ids, sc).items():
+            for i, hk in verse_hk.items():
+                if i in part["e"]:
+                    part["e"][i] = join_short(hk, part["e"][i])
             data = {"script": sc["id"], "mode": mode, **part}
             path = SITE / "data" / f"{sc['id']}-{mode}.json"
             path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
