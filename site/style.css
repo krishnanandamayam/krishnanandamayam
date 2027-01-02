@@ -53,6 +53,8 @@ html[data-script="roman"] h1.indic, html[data-script="roman"] h2.indic { font-st
   font-size: .9rem;
 }
 .brand { font-weight: 600; color: var(--accent); text-decoration: none; margin-right: .4rem; white-space: nowrap; }
+.home { color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+.home:hover { color: var(--accent); text-decoration: underline; }
 .spacer { flex: 1 1 0; }
 select, .btn, .seg button {
   font: inherit; color: var(--ink); background: var(--paper-2);
